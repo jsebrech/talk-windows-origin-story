@@ -78,12 +78,12 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 7 — The Mother of All Demos (1968): where the GUI was conceived
 
-- **On slide:** Photo slide — Douglas Engelbart at the 1968 demo (`images/engelbart-1968.jpg`) centered on white. Caption centered directly below the image: **“Douglas Engelbart — December 1968”**. No other text.
+- **On slide:** Photo slide — Douglas Engelbart using the keyset at the 1968 demo (`images/engelbart-1968.jpg`) centered on white. Caption centered directly below the image: **“Douglas Engelbart — December 1968”**. No other text.
 - **Goal:** Detour: before Windows could exist, someone had to invent the GUI.
 - **Facts:**
   - On **December 9, 1968**, **Douglas Engelbart** (SRI's Augmentation Research Center) gave a 90-minute live demo of NLS in San Francisco: **windows, hypertext, graphics, video conferencing, word processing, collaborative editing** — and **the computer mouse**. ([source](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos))
   - It spawned the Xerox PARC projects of the 1970s and influenced the operating systems of the **Macintosh** and **Microsoft Windows**. The name "Mother of All Demos" was coined later by journalist **Steven Levy**. ([source](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos))
-- **Photo:** [Douglas Engelbart, 1968 — SRI International](https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968.jpg), **CC BY-SA 3.0** (chosen by reviewer; local file `images/engelbart-1968.jpg`). Alternate: [Engelbart's prototype mouse](https://commons.wikimedia.org/wiki/File:Douglas_Engelbart's_prototype_mouse_-_Computer_History_Museum.jpg).
+- **Photo:** [Douglas Engelbart using the five-key keyset, frame from the 1968 demo footage](https://static.righto.com/images/engelbart/keyset-video.jpg) via righto.com (chosen by reviewer; local file `images/engelbart-1968.jpg`; verified: keyset in his left hand, NLS screen showing `COPY TEXT` / `STATEMENT ONE`). ⚠️ © righto.com / SRI footage, not open license (permitted per convention). Open alternate: [Douglas Engelbart, 1968 — SRI International](https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968.jpg), **CC BY-SA 3.0**; also [Engelbart's prototype mouse](https://commons.wikimedia.org/wiki/File:Douglas_Engelbart's_prototype_mouse_-_Computer_History_Museum.jpg).
 
 ### Slide 8 — Xerox Star (1981): the GUI Xerox didn't know what to do with
 
