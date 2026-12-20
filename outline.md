@@ -6,6 +6,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ## Slide 1 — Title
 
+- **On slide:** White background; waving Windows flag SVG centered in the upper half; below it the title **“Breaking Windows”** in large bold type and the subtitle **“The 50 year story from Altair to Azure”** in smaller gray type. No other text.
 - **Goal:** Hook: like all great stories, the Windows origin story is long and sordid, of heroes and villains, and begins with the humblest of beginnings.
 - **Content:** Title "Breaking Windows", subtitle "The 50 year story from Altair to Azure".
 - **Photo:** Classic waving Windows flag (1992–2001 era): [Windows Logo (1992-2001).svg](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg)
@@ -16,6 +17,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 2 — The cover that started it
 
+- **On slide:** Photo slide — the January 1975 Popular Electronics cover centered on white (max 80% slide width). Caption bottom-left in small gray type: **“Popular Electronics — January 1975”**. No other text.
 - **Goal:** Show how tiny the beginning was: a kit computer on a magazine cover.
 - **Facts:**
   - The Altair 8800, built by MITS in Albuquerque, appeared on the cover of the **January 1975 issue of Popular Electronics** — the first commercially successful personal computer. ([source](https://en.wikipedia.org/wiki/Altair_8800))
@@ -24,6 +26,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 3 — BASIC for the Altair: software vendors, not yet OS vendors
 
+- **On slide:** Photo slide — Gates and Allen at Lakeside School centered on white. Caption bottom-left: **“Altair BASIC — 1975”**. No other text.
 - **Goal:** Tell how Gates and Allen made BASIC for the Altair, demoed it, and founded Microsoft — as **software vendors for microcomputers, not yet OS vendors** (that story starts with MS-DOS in chapter 2). Notes simplified to the most interesting beats.
 - **Facts:**
   - In Paul Allen's account, they **bluffed** Ed Roberts — no code written yet — then built an **8080 simulator on a PDP-10 mainframe** and wrote the interpreter in about **eight weeks** (Gates, Allen; floating-point by **Monte Davidoff**), without ever touching an Altair. ([source](https://paulallen.com/Futurist/Microsoft.aspx), [source](https://en.wikipedia.org/wiki/Altair_BASIC))
@@ -40,6 +43,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 4 — Project Chess: IBM's rushed skunkworks and the accidental open platform
 
+- **On slide:** Photo slide — Smithsonian IBM PC 5150 photo centered on white. Caption bottom-left: **“IBM PC 5150 — 1981”**. No other text.
 - **Goal:** Show how IBM built a PC in about a year — and why that rush made it an open platform others could clone.
 - **Facts:**
   - IBM developed its personal computer in a skunkworks codenamed **Project Chess**, with funding and authority to do "whatever was needed" in the given timeframe; the **IBM PC (model 5150)** was announced **August 12, 1981**. ([source](https://en.wikipedia.org/wiki/IBM_Personal_Computer))
@@ -49,6 +53,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 5 — Gates buys QDOS: the $50,000 deal that made Microsoft an OS vendor
 
+- **On slide:** Photo slide — Tim Paterson with the 8086 board centered on white. Caption bottom-left: **“QDOS / 86-DOS — 1980–81”**. No other text.
 - **Goal:** The famous purchase that turned a language vendor into an OS vendor.
 - **Facts:**
   - IBM's first choice was **CP/M-86** from **Digital Research**, but the licensing negotiations **failed** — accounts differ on why (Gary Kildall left them to his wife Dorothy while he flew his plane). IBM turned to Microsoft, who pointed them to **86-DOS**. ([source](https://en.wikipedia.org/wiki/Gary_Kildall), [source](https://en.wikipedia.org/wiki/Dorothy_McEwen_Kildall), [source](https://en.wikipedia.org/wiki/86-DOS))
@@ -59,6 +64,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 6 — The clones: IBM's open platform becomes Microsoft's meteoric success
 
+- **On slide:** Photo slide — Compaq Portable centered on white. Caption bottom-left: **“Compaq Portable — 1983”**. No other text.
 - **Goal:** Show how the clone industry turned MS-DOS licensing into a goldmine for Microsoft.
 - **Facts:**
   - Compaq's **Portable** (announced November 1982, shipped March 1983) used a **clean-room reverse-engineered BIOS**; **Phoenix BIOS** (May 1984) then let any OEM build compatible clones without reverse-engineering — fueling both the clone industry and **sales of non-IBM versions of DOS**. ([source](https://en.wikipedia.org/wiki/BIOS), [source](https://en.wikipedia.org/wiki/Compaq_Portable))
@@ -72,6 +78,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 7 — The Mother of All Demos (1968): where the GUI was conceived
 
+- **On slide:** Photo slide — Engelbart's prototype mouse centered on white. Caption bottom-left: **“The Mother of All Demos — 1968”**. No other text.
 - **Goal:** Detour: before Windows could exist, someone had to invent the GUI.
 - **Facts:**
   - On **December 9, 1968**, **Douglas Engelbart** (SRI's Augmentation Research Center) gave a 90-minute live demo of NLS in San Francisco: **windows, hypertext, graphics, video conferencing, word processing, collaborative editing** — and **the computer mouse**. ([source](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos))
@@ -80,6 +87,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 8 — Xerox Star (1981): the GUI Xerox didn't know what to do with
 
+- **On slide:** Photo slide — Xerox Star workstation centered on white. Caption bottom-left: **“Xerox Star — 1981”**. No other text.
 - **Goal:** The first commercial GUI — and a company that failed to capitalize on it.
 - **Facts:**
   - The **Xerox 8010 Star** (1981) was the **first commercial computer with a GUI**: desktop, icons, windows, menus, mouse, WYSIWYG printing and Ethernet — built by Xerox SDD from PARC research. ([source](https://de.wikipedia.org/wiki/Xerox_Star), [source](https://pl.wikipedia.org/wiki/Xerox_Star))
@@ -89,6 +97,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 9 — The Macintosh (1984): the first popular GUI
 
+- **On slide:** Photo slide — Steve Jobs with the original Macintosh (Gotfryd, 1984) centered on white. Caption bottom-left: **“Macintosh — 1984”**. No other text.
 - **Goal:** Apple puts the GUI in millions of homes — and makes DOS look antiquated.
 - **Facts:**
   - Introduced **January 24, 1984** at **$2,495** (≈ **€7,600** today), launched with Ridley Scott's **"1984"** Super Bowl ad; **70,000 units** sold by May 3, 1984. ([source](https://en.wikipedia.org/wiki/Macintosh_128K))
@@ -102,6 +111,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 10 — Windows 1.0: a shell, not an OS
 
+- **On slide:** Photo slide — the Windows 1.0 screenshot centered on white (max 90% width). Caption bottom-left: **“Windows 1.0 — 1985”**. No other text.
 - **Goal:** Windows arrives as Microsoft's answer to the Mac's GUI — but as a shell *on top of* DOS, not a new OS.
 - **Facts:**
   - **Windows 1.0** shipped on **November 20, 1985** for **$99** (≈ **€290** today). It was not a complete operating system but an **"operating environment"** extending MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://www.computerhope.com/history/windows.htm))
@@ -112,6 +122,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 11 — Windows 3.0: the breakthrough
 
+- **On slide:** Photo slide — a Windows 3.0 screenshot (Program Manager) centered on white. Caption bottom-left: **“Windows 3.0 — 1990”**. No other text.
 - **Goal:** The moment Windows became a real product — and the moment that later poisoned the IBM relationship.
 - **Facts:**
   - **Windows 3.0** was released on **May 22, 1990** and scored a significant success, adding **virtual memory** and better multitasking of old DOS software. ([source](https://www.computerhope.com/history/windows.htm), [source](https://en.wikipedia.org/wiki/Windows_9x))
@@ -121,6 +132,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 12 — Windows 95: the phenomenon
 
+- **On slide:** Photo slide — a Windows 95 desktop screenshot centered on white. Caption bottom-left: **“Windows 95 — 1995”**. No other text.
 - **Goal:** The biggest consumer launch in the story; still DOS underneath.
 - **Facts:**
   - **Windows 95** reached retail on **August 24, 1995** and sold **over one million copies within four days**. ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://www.computerhope.com/history/windows.htm))
@@ -132,6 +144,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 13 — The partnership: OS/2
 
+- **On slide:** Photo slide — OS/2 logo or OS/2 Warp screenshot centered on white. Caption bottom-left: **“OS/2 — 1985”**. No other text.
 - **Goal:** Microsoft and IBM were supposed to build the future *together*.
 - **Facts:**
   - In **August 1985** IBM and Microsoft agreed to build **OS/2** together as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/))
@@ -139,11 +152,13 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 14 — The split
 
+- **On slide:** Two SVG logos side by side, centered: the OS/2 logo on the left, the waving Windows flag on the right. Caption bottom-left: **“The divorce — 1990–1992”**. No other text.
 - **Goal:** Windows' success destroyed the partnership; Microsoft walked away with both prized assets.
 - **Facts:**
   - Microsoft concluded users wanted **Windows**, and the partnership came apart over how to position OS/2 against it. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/))
   - The divorce took place around **1990–1992**: IBM took sole responsibility for 32-bit OS/2; Microsoft kept Windows and took over development of **OS/2 3.0**, internally known as **"NT OS/2"**. ([source](https://www.theregister.com/Print/2012/11/27/the_os_wars_os2_25years_old/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://archive.seattletimes.com/archive/19920629/1499582/computers----microsoft-ibm-set-battle-lines----divorce-is-deeper-than-first-thought))
   - IBM's OS/2 2.0 (April 1992) introduced the **Workplace Shell**, pioneering drag-into-folders and right-click context menus. ([source](https://www.britannica.com/technology/IBM-OS-2))
+- **Photo:** [OS/2 logo](https://commons.wikimedia.org/wiki/File:Os2logo.svg) and [waving Windows flag](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg), side by side.
 - **Notes:** Key story beat: "Microsoft didn't just keep Windows. It kept the secret project that was supposed to be OS/2's future."
 
 ---
@@ -152,6 +167,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 15 — Dave Cutler leaves DEC
 
+- **On slide:** Photo slide — the public-domain White House portrait of Dave Cutler centered on white. Caption bottom-left: **“Dave Cutler — 1988”**. No other text.
 - **Goal:** Introduce the legend who built the kernel everything runs on today.
 - **Facts:**
   - **Dave Cutler**, architect of DEC's **RSX-11M** and **VMS**, left Digital Equipment Corporation for Microsoft in **October 1988** and led the development of Windows NT. ([source](https://en.wikipedia.org/wiki/Dave_Cutler))
@@ -160,6 +176,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 16 — The secret project
 
+- **On slide:** The Windows NT logo SVG centered on white. Caption bottom-left: **“Project NT — 1988–1993”**. No other text.
 - **Goal:** The skunkworks itself: a clean-sheet 32-bit kernel, built in parallel with the OS/2 work.
 - **Facts:**
   - Development of Windows NT began in **late 1988**, with many engineers arriving from DEC alongside Cutler. ([source](https://en.wikipedia.org/wiki/Windows_NT))
@@ -171,6 +188,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 17 — Windows NT 3.1 ships
 
+- **On slide:** Photo slide — the Windows NT 3.1 RTM desktop screenshot centered on white (max 90% width). Caption bottom-left: **“Windows NT 3.1 — 1993”**. No other text.
 - **Goal:** The new foundation arrives — wearing a familiar face.
 - **Facts:**
   - **Windows NT 3.1** was released on **July 27, 1993**, using the **Windows 3.1 interface** over an entirely new kernel. ([source](https://en.wikipedia.org/wiki/Windows_9x))
@@ -186,6 +204,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 18 — Windows XP: one kernel to rule them all
 
+- **On slide:** Photo slide — *Bliss* (or the licensed Sonoma-hill alternative) centered on white. Caption bottom-left: **“Windows XP — 2001”**. No other text.
 - **Goal:** The two lines finally merge; the NT kernel goes consumer.
 - **Facts:**
   - **Windows XP** shipped on **October 25, 2001**, the **first consumer Windows not based on the Windows 95 kernel or MS-DOS**. ([source](https://en.wikipedia.org/wiki/Windows_XP))
@@ -196,6 +215,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 19 — One kernel, many editions: Home & Pro
 
+- **On slide:** Photo slide — a Windows 11 desktop screenshot centered on white. Caption bottom-left: **“Windows 10 / 11 — 2015 / 2021”**. No other text.
 - **Goal:** Same foundation, different packaging.
 - **Facts:**
   - **Windows 10** (July 2015) was delivered "as a service" with continuous feature updates; **Windows 11** (October 2021) centered the taskbar and raised the hardware floor to **1 GHz dual-core 64-bit**, 4 GB RAM, **TPM 2.0 and Secure Boot** — software now gating on hardware security features, not just speed. ([source](https://en.wikipedia.org/wiki/Windows_10), [source](https://en.wikipedia.org/wiki/Windows_11), [source](https://sv.wikipedia.org/wiki/Windows_11))
@@ -205,6 +225,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 20 — Windows in the cloud: Azure
 
+- **On slide:** Photo slide — Dave Cutler at the Windows Azure event centered on white. Caption bottom-left: **“Azure — 2008”**. No other text.
 - **Goal:** The NT kernel leaves the desk and runs the data center.
 - **Facts:**
   - Microsoft announced the **Azure Services Platform at PDC 2008**; **Dave Cutler** was a lead developer on it. ([source](https://en.wikipedia.org/wiki/Dave_Cutler))
@@ -213,6 +234,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 21 — Windows on Xbox
 
+- **On slide:** Photo slide — the Xbox One console centered on white. Caption bottom-left: **“Xbox One — 2013”**. No other text.
 - **Goal:** And it runs your games console, too.
 - **Facts:**
   - The **Xbox One** (2013) based its OS on **Windows 8 Core**, part of Microsoft's "Windows Everywhere" approach. ([source](https://en.wikipedia.org/wiki/Xbox_system_software))
@@ -224,6 +246,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ## Slide 22 — Closing
 
+- **On slide:** White background; waving Windows flag SVG centered in the upper half (bookend with slide 1); below it **“Thank you”** in large bold type and **“Questions?”** in smaller gray type. No other text.
 - **Goal:** Land the through-line.
 - **Content:** "From a BASIC interpreter on paper tape for a **2 MHz** 8080 in 1975 to the NT kernel in your **multi-GHz** PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
 - **Photo:** Reuse the title slide's classic waving Windows flag to bookend the story.
@@ -236,3 +259,4 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the Xerox Star blogspot image and GUI screenshot, the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), Windows screenshots and *Bliss* need a per-image license check before publishing.
 3. Cutler photo (slide 15): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
+5. Caption design: every content slide now has a small subject+year caption bottom-left (see each On slide line) — strip the captions if you want truly textless photo slides.
