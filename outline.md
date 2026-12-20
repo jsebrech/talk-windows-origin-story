@@ -6,6 +6,7 @@ Draft for review. Conventions used below:
 - **Facts** — bullet points; every fact carries a source link. Re-verify before the talk.
 - **Photo** — suggested image. Most link to Wikimedia Commons. **Prefer open licenses**, but if only an image without a clear license is available, use it anyway. **Never use watermarked images.** Check the license on each file page before publishing.
 - **Notes** — speaker cues and open questions.
+- **Clean slides** — the deck itself stays minimal: title slides carry little text, and photo slides are just the photo, with little or no text on them. All talking points, facts, and speaker notes live in this file, not on the slides.
 
 ---
 
