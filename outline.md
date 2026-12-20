@@ -1,19 +1,19 @@
-# The Origin Story of Microsoft Windows — Slide Outline
+# The Doors into Windows — Slide Outline
 
 Draft for review. Conventions used below:
 
 - **Goal** — the narrative job of the slide.
 - **Facts** — bullet points; every fact carries a source link. Re-verify before the talk.
-- **Photo** — suggested image. Most link to Wikimedia Commons; **check the license on each file page** before publishing. Screenshots of Windows itself are copyrighted — Commons hosts them under various claims, so double-check.
+- **Photo** — suggested image. Most link to Wikimedia Commons. **Prefer open licenses**, but if only an image without a clear license is available, use it anyway. **Never use watermarked images.** Check the license on each file page before publishing.
 - **Notes** — speaker cues and open questions.
 
 ---
 
 ## Slide 1 — Title
 
-- **Goal:** Set the hook: the Windows on your laptop, in the cloud, and on your TV all descend from one line of code.
-- **Content:** Title "The Origin Story of Microsoft Windows", subtitle "From the Altair to Azure — 50 years of one operating system".
-- **Photo:** Altair front panel, the machine where it started: [MITS Altair 8800 Front Panel](https://commons.wikimedia.org/wiki/File:MITS_Altair_8800_Front_Panel.jpg)
+- **Goal:** Hook: like all great stories, the Windows origin story is long and sordid, of heroes and villains, and begins with the humblest of beginnings.
+- **Content:** Title "The Doors into Windows", subtitle "From Altair to Azure, the 50 year story of one OS".
+- **Photo:** Microsoft Windows 3.1 starting screen graphic: [Windows 3.1 boot screen](https://commons.wikimedia.org/wiki/File:Windows_3.1_boot_screen.svg)
 
 ---
 
@@ -217,7 +217,7 @@ Draft for review. Conventions used below:
 
 - **Goal:** Land the through-line.
 - **Content:** "From a BASIC interpreter on paper tape in 1975 to the kernel in your PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
-- **Photo:** Reuse the title slide's Altair front panel to bookend the story.
+- **Photo:** Reuse the title slide's Windows 3.1 starting screen to bookend the story.
 
 ---
 
