@@ -13,7 +13,7 @@ Draft for review. Conventions used below:
 
 - **Goal:** Hook: like all great stories, the Windows origin story is long and sordid, of heroes and villains, and begins with the humblest of beginnings.
 - **Content:** Title "The Doors into Windows", subtitle "From Altair to Azure, the 50 year story of one OS".
-- **Photo:** Microsoft Windows 3.1 starting screen graphic: [Windows 3.1 boot screen](https://commons.wikimedia.org/wiki/File:Windows_3.1_boot_screen.svg)
+- **Photo:** Classic waving Windows flag (1992–2001 era): [Windows Logo (1992-2001).svg](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg)
 
 ---
 
@@ -217,7 +217,7 @@ Draft for review. Conventions used below:
 
 - **Goal:** Land the through-line.
 - **Content:** "From a BASIC interpreter on paper tape in 1975 to the kernel in your PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
-- **Photo:** Reuse the title slide's Windows 3.1 starting screen to bookend the story.
+- **Photo:** Reuse the title slide's classic waving Windows flag to bookend the story.
 
 ---
 
