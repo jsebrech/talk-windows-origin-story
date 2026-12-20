@@ -7,6 +7,7 @@ Draft for review. Conventions used below:
 - **Photo** — suggested image. Most link to Wikimedia Commons. **Prefer open licenses**, but if only an image without a clear license is available, use it anyway. **Never use watermarked images.** Check the license on each file page before publishing.
 - **Notes** — speaker cues and open questions.
 - **Clean slides** — the deck itself stays minimal: title slides carry little text, and photo slides are just the photo, with little or no text on them. All talking points, facts, and speaker notes live in this file, not on the slides.
+- **Prices** — every price carries a current-euro equivalent: historical USD adjusted for US CPI inflation to 2026, converted at ≈1.07 USD/EUR (December 2026), rounded. Calculators: [officialdata.org](https://www.officialdata.org), [in2013dollars.com](https://www.in2013dollars.com).
 
 ---
 
@@ -25,7 +26,7 @@ Draft for review. Conventions used below:
 - **Goal:** Show how tiny the beginning was: a kit computer on a magazine cover.
 - **Facts:**
   - The Altair 8800, built by MITS in Albuquerque, appeared on the cover of the **January 1975 issue of Popular Electronics** — the first commercially successful personal computer. ([source](https://en.wikipedia.org/wiki/Altair_8800))
-  - It was sold as a kit for about **$400** (about $600 assembled), based on the Intel 8080 CPU, with 256 bytes of RAM and no screen — just switches and LEDs on the front panel. ([source](https://fr.wikipedia.org/wiki/Altair_8800))
+  - It was sold as a kit for about **$400** (≈ **€2,300** today; about $600 assembled, ≈ **€3,500** today), based on the Intel 8080 CPU, with 256 bytes of RAM and no screen — just switches and LEDs on the front panel. ([source](https://fr.wikipedia.org/wiki/Altair_8800))
 - **Photo:** Ed Roberts (MITS founder) with the Altair 8800: [Computer History Museum](https://www.computerhistory.org/revolution/personal-computers/17/312/1143) — ⚠️ © CHM, not open license (permitted per convention when no open alternative fits). Open-license fallbacks: [front panel close-up](https://commons.wikimedia.org/wiki/File:MITS_Altair_8800_Front_Panel.jpg), [Altair 8800b system](https://commons.wikimedia.org/wiki/File:Altair_8800b_Computer.jpg).
 
 ### Slide 3 — Two friends write a BASIC
@@ -72,7 +73,7 @@ Draft for review. Conventions used below:
 - **Goal:** The purchase and the licensing trick that made Microsoft rich.
 - **Facts:**
   - 86-DOS started as **QDOS** ("Quick and Dirty Operating System"), written by **Tim Paterson** at **Seattle Computer Products**. ([source](https://en.wikipedia.org/wiki/86-DOS))
-  - Microsoft took a **non-exclusive license for $25,000 in December 1980**, then **hired Paterson in May 1981** to port the system to the IBM PC's slower, cheaper **Intel 8088**. ([source](https://en.wikipedia.org/wiki/86-DOS))
+  - Microsoft took a **non-exclusive license for $25,000 in December 1980** (≈ **€95,000** today), then **hired Paterson in May 1981** to port the system to the IBM PC's slower, cheaper **Intel 8088**. ([source](https://en.wikipedia.org/wiki/86-DOS))
   - On **July 27, 1981** Microsoft acquired full rights and renamed it **MS-DOS**. ([source](https://en.wikipedia.org/wiki/Tim_Paterson))
   - IBM shipped it as **PC DOS** with its PCs, but Microsoft kept the right to sell **MS-DOS** to everyone else — the clause that let Microsoft outgrow IBM. ([source](https://en.wikipedia.org/wiki/MS-DOS))
 - **Photo:** Tim Paterson's work preserved at the Computer History Museum (MS-DOS source code release) — link the [86-DOS article](https://en.wikipedia.org/wiki/86-DOS) for references; or reuse the 5150 photo.
@@ -85,7 +86,7 @@ Draft for review. Conventions used below:
 
 - **Goal:** Establish the key technical fact: early Windows ran *on top of* DOS.
 - **Facts:**
-  - **Windows 1.0** shipped on **November 20, 1985** for **$99**. It was not a complete operating system but an **"operating environment"** extending MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://www.computerhope.com/history/windows.htm))
+  - **Windows 1.0** shipped on **November 20, 1985** for **$99** (≈ **€290** today). It was not a complete operating system but an **"operating environment"** extending MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://www.computerhope.com/history/windows.htm))
   - It was initially named **"Interface Manager"**; marketing head **Rowland Hanson** argued "Windows" would sell better. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - It achieved little popularity. ([source](https://en.wikipedia.org/wiki/Windows_9x))
 - **Photo:** Browse [Windows 1.x/2.x screenshots on Commons](https://commons.wikimedia.org/wiki/Category:Windows_screenshots)
@@ -162,8 +163,8 @@ Draft for review. Conventions used below:
 - **Goal:** The one scandal of the project — and its silent resolution.
 - **Facts:**
   - DEC accused Cutler of bringing **MICA's source code** to Microsoft and sued. ([source](https://en.wikipedia.org/wiki/Windows_NT))
-  - The case was settled privately: Microsoft paid DEC **$150 million** and agreed to support DEC's **Alpha** processor in Windows NT. ([source](https://en.wikipedia.org/wiki/Windows_NT))
-- **Notes:** If challenged on the $150M figure, the primary long-form source is G. Pascal Zachary's *Showstopper!* (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!))
+  - Rather than going to court, Microsoft settled with DEC: reported figures vary — **$65–100 million** (≈ **€150–220 million** today) — plus commitments to market VMS, train DEC personnel, and keep supporting DEC's **Alpha** processor in Windows NT. ([source](https://en.wikipedia.org/wiki/Windows_NT))
+- **Notes:** Figure caveat: the often-repeated **$150 million** is NT's *development cost*, not the settlement ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1)); one contemporary account put the total settlement package at ~$105 million including support commitments ([source](https://www.techmonitor.ai/technology/dec_forced_microsoft_into_alliance_with_legal_threat)). Primary long-form source: G. Pascal Zachary's *Showstopper!* (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!))
 
 ### Slide 17 — Windows NT 3.1 ships
 
@@ -171,6 +172,7 @@ Draft for review. Conventions used below:
 - **Facts:**
   - **Windows NT 3.1** was released on **July 27, 1993**, using the **Windows 3.1 interface** over an entirely new kernel. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - The new kernel brought **preemptive multitasking**, the **NTFS** file system, and **native Unicode**. ([source](https://en.wikipedia.org/wiki/Windows_NT))
+  - NT's reported **development cost: $150 million** (≈ **€325 million** today) — 250 programmers wrote 5.6 million lines of code. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - The definitive account of the project is **G. Pascal Zachary's *Showstopper!*** (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!))
 - **Photo:** NT 3.1 screenshots — see the "Screenshots of Windows NT 3.1" subcategory in [Windows screenshots on Commons](https://commons.wikimedia.org/wiki/Category:Windows_screenshots)
 
