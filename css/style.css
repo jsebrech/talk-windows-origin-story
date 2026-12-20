@@ -212,6 +212,28 @@ body {
     text-align: center;
 }
 
+.nav__btn--fullscreen {
+    position: absolute;
+    right: var(--slide-padding);
+    opacity: 0.35;
+}
+
+.nav__btn--fullscreen:hover {
+    opacity: 1;
+}
+
+.nav__btn--fullscreen .icon-collapse {
+    display: none;
+}
+
+.nav__btn--fullscreen.active .icon-expand {
+    display: none;
+}
+
+.nav__btn--fullscreen.active .icon-collapse {
+    display: block;
+}
+
 .progress {
     position: absolute;
     bottom: var(--nav-size);

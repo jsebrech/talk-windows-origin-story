@@ -10,28 +10,28 @@
     <div class="presentation">
         <div class="slides">
 
-            <section class="slide slide--title active">
+            <section class="slide slide--title active" id="title">
                 <div class="slide__content">
                     <h1 class="slide__title">Lorem Ipsum</h1>
                     <p class="slide__subtitle">A placeholder presentation</p>
                 </div>
             </section>
 
-            <section class="slide">
+            <section class="slide" id="slide-2">
                 <div class="slide__content">
                     <h2 class="slide__heading">Slide One</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
                 </div>
             </section>
 
-            <section class="slide">
+            <section class="slide" id="slide-3">
                 <div class="slide__content">
                     <h2 class="slide__heading">Slide Two</h2>
                     <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                 </div>
             </section>
 
-            <section class="slide">
+            <section class="slide" id="slide-4">
                 <div class="slide__content">
                     <h2 class="slide__heading">Slide Three</h2>
                     <ul class="slide__list">
@@ -43,7 +43,7 @@
                 </div>
             </section>
 
-            <section class="slide">
+            <section class="slide" id="thanks">
                 <div class="slide__content slide__content--centered">
                     <svg class="slide__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="12" cy="12" r="10"/>
@@ -66,6 +66,20 @@
             <button class="nav__btn nav__btn--next" aria-label="Next slide">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <polyline points="9 18 15 12 9 6"/>
+                </svg>
+            </button>
+            <button class="nav__btn nav__btn--fullscreen" aria-label="Toggle fullscreen">
+                <svg class="icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                </svg>
+                <svg class="icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="4 14 10 14 10 20"/>
+                    <polyline points="20 10 14 10 14 4"/>
+                    <line x1="14" y1="10" x2="21" y2="3"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
                 </svg>
             </button>
         </nav>

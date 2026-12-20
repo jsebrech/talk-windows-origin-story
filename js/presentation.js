@@ -7,6 +7,7 @@
 
     var prevBtn = document.querySelector('.nav__btn--prev');
     var nextBtn = document.querySelector('.nav__btn--next');
+    var fsBtn = document.querySelector('.nav__btn--fullscreen');
     var currentEl = document.querySelector('.nav__current');
     var totalEl = document.querySelector('.nav__total');
     var progressBar = document.querySelector('.progress__bar');
@@ -16,16 +17,37 @@
 
     totalEl.textContent = total;
 
-    function goTo(index) {
+    function slideId(index) {
+        return slides[index].id || 'slide-' + (index + 1);
+    }
+
+    function indexFromHash() {
+        var hash = window.location.hash.slice(1);
+        if (!hash) return 0;
+        for (var i = 0; i < total; i++) {
+            if (slideId(i) === hash) return i;
+        }
+        var num = parseInt(hash, 10);
+        if (!isNaN(num) && num >= 1 && num <= total) return num - 1;
+        return 0;
+    }
+
+    function goTo(index, updateHash) {
         if (index < 0 || index >= total || index === current) return;
 
         slides[current].classList.remove('active');
-        slides[current].classList.add(index > current ? 'prev' : '');
+        if (index > current) {
+            slides[current].classList.add('prev');
+        }
 
         current = index;
 
         slides[current].classList.remove('prev');
         slides[current].classList.add('active');
+
+        if (updateHash !== false) {
+            history.replaceState(null, '', '#' + slideId(current));
+        }
 
         updateUI();
     }
@@ -44,6 +66,18 @@
         nextBtn.disabled = current === total - 1;
         progressBar.style.width = ((current + 1) / total * 100) + '%';
     }
+
+    function toggleFullscreen() {
+        if (document.fullscreenElement) {
+            document.exitFullscreen();
+        } else {
+            document.documentElement.requestFullscreen();
+        }
+    }
+
+    document.addEventListener('fullscreenchange', function () {
+        fsBtn.classList.toggle('active', !!document.fullscreenElement);
+    });
 
     document.addEventListener('keydown', function (e) {
         switch (e.key) {
@@ -68,11 +102,17 @@
                 e.preventDefault();
                 goTo(total - 1);
                 break;
+            case 'f':
+            case 'F':
+                e.preventDefault();
+                toggleFullscreen();
+                break;
         }
     });
 
     prevBtn.addEventListener('click', prev);
     nextBtn.addEventListener('click', next);
+    fsBtn.addEventListener('click', toggleFullscreen);
 
     document.addEventListener('touchstart', function (e) {
         touchStartX = e.changedTouches[0].screenX;
@@ -96,5 +136,18 @@
         else if (x < 0.3) prev();
     });
 
+    window.addEventListener('hashchange', function () {
+        goTo(indexFromHash(), false);
+    });
+
+    slides.forEach(function (slide, i) {
+        if (!slide.id) slide.id = 'slide-' + (i + 1);
+    });
+
+    current = indexFromHash();
+    slides.forEach(function (slide, i) {
+        slide.classList.toggle('active', i === current);
+    });
+    history.replaceState(null, '', '#' + slideId(current));
     updateUI();
 })();
