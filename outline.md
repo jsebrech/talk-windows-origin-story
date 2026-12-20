@@ -25,7 +25,7 @@ Draft for review. Conventions used below:
 - **Facts:**
   - The Altair 8800, built by MITS in Albuquerque, appeared on the cover of the **January 1975 issue of Popular Electronics** — the first commercially successful personal computer. ([source](https://en.wikipedia.org/wiki/Altair_8800))
   - It was sold as a kit for about **$400** (about $600 assembled), based on the Intel 8080 CPU, with 256 bytes of RAM and no screen — just switches and LEDs on the front panel. ([source](https://fr.wikipedia.org/wiki/Altair_8800))
-- **Photo:** [Altair 8800 at the Computer History Museum](https://commons.wikimedia.org/wiki/File:Altair_8800_at_the_Computer_History_Museum.jpg)
+- **Photo:** Ed Roberts (MITS founder) with the Altair 8800: [Computer History Museum](https://www.computerhistory.org/revolution/personal-computers/17/312/1143) — ⚠️ © CHM, not open license (permitted per convention when no open alternative fits). Open-license fallbacks: [front panel close-up](https://commons.wikimedia.org/wiki/File:MITS_Altair_8800_Front_Panel.jpg), [Altair 8800b system](https://commons.wikimedia.org/wiki/File:Altair_8800b_Computer.jpg).
 
 ### Slide 3 — Two friends write a BASIC
 
