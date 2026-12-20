@@ -31,13 +31,16 @@ Draft for review. Conventions used below:
   - It was sold as a kit for about **$400** (≈ **€2,300** today; about $600 assembled, ≈ **€3,500** today), based on the **Intel 8080 @ 2 MHz** (8-bit), with 256 bytes of RAM and no screen — just switches and LEDs on the front panel. ([source](https://fr.wikipedia.org/wiki/Altair_8800))
 - **Photo:** Ed Roberts (MITS founder) with the Altair 8800: [Computer History Museum](https://www.computerhistory.org/revolution/personal-computers/17/312/1143) — ⚠️ © CHM, not open license (permitted per convention when no open alternative fits). Open-license fallbacks: [front panel close-up](https://commons.wikimedia.org/wiki/File:MITS_Altair_8800_Front_Panel.jpg), [Altair 8800b system](https://commons.wikimedia.org/wiki/File:Altair_8800b_Computer.jpg).
 
-### Slide 3 — Two friends write a BASIC
+### Slide 3 — BASIC for the Altair: software vendors, not yet OS vendors
 
-- **Goal:** Introduce Gates and Allen, and the audacity of writing software for a machine they didn't own.
+- **Goal:** Tell how Gates and Allen created BASIC for the Altair and became **software vendors for microcomputers** — and stress that they were **not yet an OS vendor**; that story only begins with MS-DOS in chapter 2.
 - **Facts:**
-  - Bill Gates and Paul Allen read the January 1975 Popular Electronics and realized selling **software** for cheap computers would soon be a business. ([source](https://en.wikipedia.org/wiki/Altair_BASIC))
-  - They figured they had **30 days** before someone else beat them to it, and wrote a BASIC interpreter on a **PDP-10 mainframe simulator** — Gates, Allen, with floating-point routines by Monte Davidoff. ([source](https://en.wikipedia.org/wiki/Altair_8800), [source](https://en.wikipedia.org/wiki/Altair_BASIC))
-  - They had **no Altair** to test on; the interpreter had never run on real hardware. ([source](https://en.wikipedia.org/wiki/Altair_8800))
+  - They read the January 1975 Popular Electronics and concluded that **software** for cheap microcomputers would be the business. ([source](https://en.wikipedia.org/wiki/Altair_BASIC))
+  - In Paul Allen's account, they **bluffed** MITS founder Ed Roberts: though they had written no code yet, they said they had a BASIC running on the Altair and arranged a demo. ([source](https://paulallen.com/Futurist/Microsoft.aspx))
+  - They then built an **8080 simulator on a PDP-10 mainframe** and wrote the interpreter in about **eight weeks** — Gates on the interpreter, Allen on the simulator, **Monte Davidoff** on the floating-point routines — without ever touching an Altair. ([source](https://en.wikipedia.org/wiki/Altair_BASIC), [source](https://paulallen.com/Futurist/Microsoft.aspx), [source](https://en.wikipedia.org/wiki/Altair_8800))
+  - The result, **Altair BASIC**, became **Microsoft's first product**, licensed to MITS **per copy** (reported **$35 per copy**, ≈ **€205** today) — the per-copy software license as a business model. ([source](https://en.wikipedia.org/wiki/Altair_BASIC), [source](https://fr.wikipedia.org/wiki/Altair_8800))
+  - It launched them as **software vendors for microcomputers**: Microsoft BASIC was ported and licensed across the growing range of 8- and 16-bit machines. ([source](https://en.wikipedia.org/wiki/Microsoft_BASIC), [source](https://fr.wikipedia.org/wiki/Altair_8800))
+  - At this point they were **not an OS vendor**: the Altair ran MITS's own monitor software, and the era's dominant microcomputer OS was **CP/M** from **Digital Research**. Microsoft's operating-system story begins later — with **86-DOS/MS-DOS** in chapter 2. ([source](https://en.wikipedia.org/wiki/Altair_8800), [source](https://en.wikipedia.org/wiki/CP/M))
 - **Photo:** Gates and Allen at Lakeside School, 1970: [Paul Allen and Bill Gates at Lakeside School in 1970](https://commons.wikimedia.org/wiki/File:Paul_Allen_and_Bill_Gates_at_Lakeside_School_in_1970.jpg)
 
 ### Slide 4 — "PRINT 2+2" and the founding of Microsoft
@@ -46,7 +49,6 @@ Draft for review. Conventions used below:
 - **Facts:**
   - Paul Allen flew to Albuquerque with the BASIC on **paper tape**; the first time it ran it printed `READY`, and `PRINT 2+2` correctly answered `4`. ([source](https://en.wikipedia.org/wiki/Altair_8800))
   - Gates joined him and they formed **Microsoft** — then spelled **"Micro-Soft"** — in **1975** in Albuquerque. ([source](https://en.wikipedia.org/wiki/Altair_8800), [source](https://en.wikipedia.org/wiki/Microsoft))
-  - Altair BASIC became **Microsoft's first product**, licensed to MITS per-copy. ([source](https://en.wikipedia.org/wiki/Altair_BASIC))
 - **Photo:** The famous 1977 Albuquerque mugshot of Bill Gates (a real traffic-stop photo — good talk material): [Bill Gates mugshot](https://commons.wikimedia.org/wiki/File:Bill_Gates_mugshot.png)
 - **Notes:** Optional beat: Gates' **1976 Open Letter to Hobbyists**, arguing software must be paid for — the moment Microsoft's business model was declared. ([source](https://en.wikipedia.org/wiki/Open_Letter_to_Hobbyists))
 
