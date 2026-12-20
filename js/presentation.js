@@ -18,6 +18,10 @@
     var touchStartY = 0;
     var isSwiping = false;
 
+    var fsSupported = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+    var isStandalone = window.navigator.standalone === true ||
+        (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+
     totalEl.textContent = total;
 
     function slideId(index) {
@@ -78,6 +82,7 @@
     }
 
     function toggleFullscreen() {
+        if (!fsSupported) return;
         if (document.fullscreenElement) {
             document.exitFullscreen();
         } else {
@@ -191,4 +196,8 @@
     history.replaceState(null, '', '#' + slideId(current));
     updateUI();
     updateFsIcons();
+
+    if (fsBtn && (!fsSupported || isStandalone)) {
+        fsBtn.style.display = 'none';
+    }
 })();
