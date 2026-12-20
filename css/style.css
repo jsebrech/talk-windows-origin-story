@@ -1,0 +1,247 @@
+:root {
+    --color-bg: #ffffff;
+    --color-text: #1a1a1a;
+    --color-text-muted: #666666;
+    --color-accent: #0078d4;
+    --color-accent-hover: #106ebe;
+    --color-border: #e0e0e0;
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+    --slide-padding: clamp(2rem, 5vw, 4rem);
+    --nav-size: 48px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.presentation {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.slides {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--slide-padding);
+    padding-bottom: calc(var(--slide-padding) + var(--nav-size));
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(40px);
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+}
+
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.slide.prev {
+    transform: translateX(-40px);
+}
+
+.slide__content {
+    max-width: 800px;
+    width: 100%;
+}
+
+.slide__content--centered {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.slide--title .slide__content {
+    text-align: center;
+}
+
+.slide__title {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+}
+
+.slide__subtitle {
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    color: var(--color-text-muted);
+    font-weight: 400;
+}
+
+.slide__heading {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.5rem;
+    color: var(--color-text);
+}
+
+.slide p {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--color-text-muted);
+    max-width: 65ch;
+}
+
+.slide__content--centered p {
+    max-width: none;
+}
+
+.slide__list {
+    list-style: none;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--color-text-muted);
+}
+
+.slide__list li {
+    padding: 0.75rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.slide__list li:last-child {
+    border-bottom: none;
+}
+
+.slide__list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background: var(--color-accent);
+}
+
+.slide__icon {
+    width: 64px;
+    height: 64px;
+    color: var(--color-accent);
+}
+
+.nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--nav-size);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0 var(--slide-padding);
+    background: var(--color-bg);
+    border-top: 1px solid var(--color-border);
+}
+
+.nav__btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: transparent;
+    color: var(--color-text-muted);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background 0.15s, color 0.15s;
+}
+
+.nav__btn:hover {
+    background: var(--color-border);
+    color: var(--color-text);
+}
+
+.nav__btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.nav__btn:disabled:hover {
+    background: transparent;
+    color: var(--color-text-muted);
+}
+
+.nav__btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.nav__counter {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    min-width: 60px;
+    text-align: center;
+}
+
+.progress {
+    position: absolute;
+    bottom: var(--nav-size);
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--color-border);
+}
+
+.progress__bar {
+    height: 100%;
+    background: var(--color-accent);
+    width: 0%;
+    transition: width 0.35s ease;
+}
+
+@media (max-width: 600px) {
+    :root {
+        --nav-size: 56px;
+    }
+
+    .nav__btn {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slide,
+    .progress__bar {
+        transition: none;
+    }
+}

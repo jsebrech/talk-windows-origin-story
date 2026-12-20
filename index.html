@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide Deck</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="presentation">
+        <div class="slides">
+
+            <section class="slide slide--title active">
+                <div class="slide__content">
+                    <h1 class="slide__title">Lorem Ipsum</h1>
+                    <p class="slide__subtitle">A placeholder presentation</p>
+                </div>
+            </section>
+
+            <section class="slide">
+                <div class="slide__content">
+                    <h2 class="slide__heading">Slide One</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                </div>
+            </section>
+
+            <section class="slide">
+                <div class="slide__content">
+                    <h2 class="slide__heading">Slide Two</h2>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+            </section>
+
+            <section class="slide">
+                <div class="slide__content">
+                    <h2 class="slide__heading">Slide Three</h2>
+                    <ul class="slide__list">
+                        <li>Lorem ipsum dolor sit amet</li>
+                        <li>Consectetur adipiscing elit</li>
+                        <li>Sed do eiusmod tempor</li>
+                        <li>Incididunt ut labore et dolore</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="slide">
+                <div class="slide__content slide__content--centered">
+                    <svg class="slide__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 6v6l4 2"/>
+                    </svg>
+                    <h2 class="slide__heading">Thank You</h2>
+                    <p>Questions?</p>
+                </div>
+            </section>
+
+        </div>
+
+        <nav class="nav">
+            <button class="nav__btn nav__btn--prev" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"/>
+                </svg>
+            </button>
+            <span class="nav__counter"><span class="nav__current">1</span> / <span class="nav__total">5</span></span>
+            <button class="nav__btn nav__btn--next" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"/>
+                </svg>
+            </button>
+        </nav>
+
+        <div class="progress">
+            <div class="progress__bar"></div>
+        </div>
+    </div>
+
+    <script src="js/presentation.js"></script>
+</body>
+</html>
