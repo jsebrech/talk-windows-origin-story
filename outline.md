@@ -6,7 +6,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ## Slide 1 — Title
 
-- **On slide:** White background; waving Windows flag SVG centered in the upper half; below it the title **“Breaking Windows”** in large bold type and the subtitle **“The 50 year story from Altair to Azure”** in smaller gray type. No other text.
+- **On slide:** White background; waving Windows flag SVG (`images/flag-windows.svg`) centered in the upper half; below it the title **“Breaking Windows”** in large bold type and the subtitle **“The 50 year story from Altair to Azure”** in smaller gray type. No other text.
 - **Goal:** Hook: like all great stories, the Windows origin story is long and sordid, of heroes and villains, and begins with the humblest of beginnings.
 - **Content:** Title "Breaking Windows", subtitle "The 50 year story from Altair to Azure".
 - **Photo:** Classic waving Windows flag (1992–2001 era): [Windows Logo (1992-2001).svg](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg)
@@ -17,7 +17,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 2 — The cover that started it
 
-- **On slide:** Photo slide — the January 1975 Popular Electronics cover centered on white (max 80% slide width). Caption centered directly below the image in small gray type: **“Popular Electronics — January 1975”**. No other text.
+- **On slide:** Photo slide — the January 1975 Popular Electronics cover (`images/popular-electronics-1975-01.jpg`) centered on white (max 80% slide width). Caption centered directly below the image in small gray type: **“Popular Electronics — January 1975”**. No other text.
 - **Goal:** Show how tiny the beginning was: a kit computer on a magazine cover.
 - **Facts:**
   - The Altair 8800, built by MITS in Albuquerque, appeared on the cover of the **January 1975 issue of Popular Electronics** — the first commercially successful personal computer. ([source](https://en.wikipedia.org/wiki/Altair_8800))
@@ -26,7 +26,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 3 — BASIC for the Altair: software vendors, not yet OS vendors
 
-- **On slide:** Photo slide — Gates and Allen at Lakeside School centered on white. No caption, no other text.
+- **On slide:** Photo slide — Gates and Allen at Lakeside School (`images/gates-allen-lakeside-1970.jpg`) centered on white. No caption, no other text.
 - **Goal:** Tell how Gates and Allen made BASIC for the Altair, demoed it, and founded Microsoft — as **software vendors for microcomputers, not yet OS vendors** (that story starts with MS-DOS in chapter 2). Notes simplified to the most interesting beats.
 - **Facts:**
   - In Paul Allen's account, they **bluffed** Ed Roberts — no code written yet — then built an **8080 simulator on a PDP-10 mainframe** and wrote the interpreter in about **eight weeks** (Gates, Allen; floating-point by **Monte Davidoff**), without ever touching an Altair. ([source](https://paulallen.com/Futurist/Microsoft.aspx), [source](https://en.wikipedia.org/wiki/Altair_BASIC))
@@ -43,7 +43,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 4 — Project Chess: IBM's rushed skunkworks and the accidental open platform
 
-- **On slide:** Photo slide — Smithsonian IBM PC 5150 photo centered on white. Caption centered directly below the image: **“IBM PC 5150 — 1981”**. No other text.
+- **On slide:** Photo slide — IBM PC 5150 (`images/ibm-pc-5150.jpg`) centered on white. ⚠️ local file is currently the Commons CC-BY alternate: the Smithsonian (chosen source) blocks automated downloads, so drop the Smithsonian photo into this filename to swap. Caption centered directly below the image: **“IBM PC 5150 — 1981”**. No other text.
 - **Goal:** Show how IBM built a PC in about a year — and why that rush made it an open platform others could clone.
 - **Facts:**
   - IBM developed its personal computer in a skunkworks codenamed **Project Chess**, with funding and authority to do "whatever was needed" in the given timeframe; the **IBM PC (model 5150)** was announced **August 12, 1981**. ([source](https://en.wikipedia.org/wiki/IBM_Personal_Computer))
@@ -53,7 +53,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 5 — Gates buys QDOS: the $50,000 deal that made Microsoft an OS vendor
 
-- **On slide:** Photo slide — Tim Paterson with the 8086 board centered on white. No caption, no other text.
+- **On slide:** Photo slide — Tim Paterson with the 8086 board (`images/tim-paterson.jpg`) centered on white. No caption, no other text.
 - **Goal:** The famous purchase that turned a language vendor into an OS vendor.
 - **Facts:**
   - IBM's first choice was **CP/M-86** from **Digital Research**, but the licensing negotiations **failed** — accounts differ on why (Gary Kildall left them to his wife Dorothy while he flew his plane). IBM turned to Microsoft, who pointed them to **86-DOS**. ([source](https://en.wikipedia.org/wiki/Gary_Kildall), [source](https://en.wikipedia.org/wiki/Dorothy_McEwen_Kildall), [source](https://en.wikipedia.org/wiki/86-DOS))
@@ -64,7 +64,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 6 — The clones: IBM's open platform becomes Microsoft's meteoric success
 
-- **On slide:** Photo slide — Compaq Portable centered on white. Caption centered directly below the image: **“Compaq Portable — 1983”**. No other text.
+- **On slide:** Photo slide — Compaq Portable (`images/compaq-portable.jpg`) centered on white. Caption centered directly below the image: **“Compaq Portable — 1983”**. No other text.
 - **Goal:** Show how the clone industry turned MS-DOS licensing into a goldmine for Microsoft.
 - **Facts:**
   - Compaq's **Portable** (announced November 1982, shipped March 1983) used a **clean-room reverse-engineered BIOS**; **Phoenix BIOS** (May 1984) then let any OEM build compatible clones without reverse-engineering — fueling both the clone industry and **sales of non-IBM versions of DOS**. ([source](https://en.wikipedia.org/wiki/BIOS), [source](https://en.wikipedia.org/wiki/Compaq_Portable))
@@ -78,16 +78,16 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 7 — The Mother of All Demos (1968): where the GUI was conceived
 
-- **On slide:** Photo slide — Engelbart's prototype mouse centered on white. No caption, no other text.
+- **On slide:** Photo slide — Douglas Engelbart at the 1968 demo (`images/engelbart-1968.jpg`) centered on white. Caption centered directly below the image: **“Douglas Engelbart — December 1968”**. No other text.
 - **Goal:** Detour: before Windows could exist, someone had to invent the GUI.
 - **Facts:**
   - On **December 9, 1968**, **Douglas Engelbart** (SRI's Augmentation Research Center) gave a 90-minute live demo of NLS in San Francisco: **windows, hypertext, graphics, video conferencing, word processing, collaborative editing** — and **the computer mouse**. ([source](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos))
   - It spawned the Xerox PARC projects of the 1970s and influenced the operating systems of the **Macintosh** and **Microsoft Windows**. The name "Mother of All Demos" was coined later by journalist **Steven Levy**. ([source](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos))
-- **Photo:** [Engelbart's prototype mouse](https://commons.wikimedia.org/wiki/File:Douglas_Engelbart's_prototype_mouse_-_Computer_History_Museum.jpg) (Commons/CHM, open) — or photos from the demo itself via the [article](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos).
+- **Photo:** [Douglas Engelbart, 1968 — SRI International](https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968.jpg), **CC BY-SA 3.0** (chosen by reviewer; local file `images/engelbart-1968.jpg`). Alternate: [Engelbart's prototype mouse](https://commons.wikimedia.org/wiki/File:Douglas_Engelbart's_prototype_mouse_-_Computer_History_Museum.jpg).
 
 ### Slide 8 — Xerox Star (1981): the GUI Xerox didn't know what to do with
 
-- **On slide:** Photo slide — Xerox Star workstation centered on white. Caption centered directly below the image: **“Xerox Star — 1981”**. No other text.
+- **On slide:** Photo slide — Xerox Star workstation (`images/xerox-star.jpg`) centered on white. Caption centered directly below the image: **“Xerox Star — 1981”**. No other text.
 - **Goal:** The first commercial GUI — and a company that failed to capitalize on it.
 - **Facts:**
   - The **Xerox 8010 Star** (1981) was the **first commercial computer with a GUI**: desktop, icons, windows, menus, mouse, WYSIWYG printing and Ethernet — built by Xerox SDD from PARC research. ([source](https://de.wikipedia.org/wiki/Xerox_Star), [source](https://pl.wikipedia.org/wiki/Xerox_Star))
@@ -97,7 +97,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 9 — The Macintosh (1984): the first popular GUI
 
-- **On slide:** Photo slide — Steve Jobs with the original Macintosh (Gotfryd, 1984) centered on white. Caption centered directly below the image: **“Macintosh — 1984”**. No other text.
+- **On slide:** Photo slide — Steve Jobs with the original Macintosh (Gotfryd, 1984) (`images/steve-jobs-macintosh-1984.jpg`) centered on white. Caption centered directly below the image: **“Macintosh — 1984”**. No other text.
 - **Goal:** Apple puts the GUI in millions of homes — and makes DOS look antiquated.
 - **Facts:**
   - Introduced **January 24, 1984** at **$2,495** (≈ **€7,600** today), launched with Ridley Scott's **"1984"** Super Bowl ad; **70,000 units** sold by May 3, 1984. ([source](https://en.wikipedia.org/wiki/Macintosh_128K))
@@ -259,4 +259,5 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the Xerox Star blogspot image and GUI screenshot, the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), Windows screenshots and *Bliss* need a per-image license check before publishing.
 3. Cutler photo (slide 15): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
-5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3, 5, 7 and 14 have no caption. Add more or strip all if you prefer.
+5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3, 5 and 14 have no caption. Add more or strip all if you prefer.
+6. Slide 4 image: the Smithsonian blocks automated downloads (request verification), so the built slide currently uses the Commons CC-BY alternate in `images/ibm-pc-5150.jpg` — drop the Smithsonian photo into that filename to swap.

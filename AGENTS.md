@@ -4,7 +4,7 @@ Working conventions for anyone (human or agent) editing this repository.
 
 ## Project
 
-GitHub Pages slide deck for the talk **"Breaking Windows — The 50 year story from Altair to Azure"**. Raw HTML/CSS/JS (no framework), responsive, navigable by keyboard, mouse and touch, Metro-inspired clean design on a white background. The current demo deck lives in `index.html`, `css/style.css`, `js/presentation.js`.
+GitHub Pages slide deck for the talk **"Breaking Windows — The 50 year story from Altair to Azure"**. Raw HTML/CSS/JS (no framework), responsive, navigable by keyboard, mouse and touch, Metro-inspired clean design on a white background. The deck lives in `index.html`, `css/style.css`, `js/presentation.js` and is built from the On slide lines in `outline.md`; slides 1–9 (through chapter 3) are implemented, the remaining slides are pending.
 
 ## Content workflow
 
@@ -14,7 +14,7 @@ GitHub Pages slide deck for the talk **"Breaking Windows — The 50 year story f
 - **Sources:** every fact carries a source link. Re-verify before the talk.
 - **MHz thread:** clock speeds are noted at each step where relevant — together they trace how hardware determined software, from the 8080's 2 MHz to multi-GHz multi-core.
 - **Prices:** every price carries a current-euro equivalent — historical USD adjusted for US CPI inflation to 2026, converted at ≈1.07 USD/EUR, rounded. Calculators: officialdata.org, in2013dollars.com.
-- **Photos:** prefer open licenses, but if only an image without a clear license is available, use it anyway. **Never use watermarked images.** Check the license on each file page before publishing. Photos are linked in `outline.md`, not committed to the repo.
+- **Photos:** prefer open licenses, but if only an image without a clear license is available, use it anyway. **Never use watermarked images.** Check the license on each file page before publishing. Photos are downloaded into `images/` and committed to the repo; `outline.md` keeps the source links for provenance and licensing, and each On slide line names the local file.
 
 ## Deck technical notes
 

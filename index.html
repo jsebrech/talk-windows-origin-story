@@ -8,55 +8,73 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="theme-color" content="#ffffff">
     <link rel="manifest" href="manifest.json">
-    <title>Slide Deck</title>
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <title>Breaking Windows</title>
+    <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
     <div class="presentation">
         <div class="slides">
 
             <section class="slide slide--title active" id="title">
-                <div class="slide__content">
-                    <h1 class="slide__title">Lorem Ipsum</h1>
-                    <p class="slide__subtitle">A placeholder presentation</p>
-                </div>
-            </section>
-
-            <section class="slide" id="slide-2">
-                <div class="slide__content">
-                    <h2 class="slide__heading">Slide One</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
-                </div>
-            </section>
-
-            <section class="slide" id="slide-3">
-                <div class="slide__content">
-                    <h2 class="slide__heading">Slide Two</h2>
-                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-                </div>
-            </section>
-
-            <section class="slide" id="slide-4">
-                <div class="slide__content">
-                    <h2 class="slide__heading">Slide Three</h2>
-                    <ul class="slide__list">
-                        <li>Lorem ipsum dolor sit amet</li>
-                        <li>Consectetur adipiscing elit</li>
-                        <li>Sed do eiusmod tempor</li>
-                        <li>Incididunt ut labore et dolore</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section class="slide" id="thanks">
                 <div class="slide__content slide__content--centered">
-                    <svg class="slide__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"/>
-                        <path d="M12 6v6l4 2"/>
-                    </svg>
-                    <h2 class="slide__heading">Thank You</h2>
-                    <p>Questions?</p>
+                    <img class="slide__flag" src="images/flag-windows.svg" alt="Waving Windows flag">
+                    <h1 class="slide__title">Breaking Windows</h1>
+                    <p class="slide__subtitle">The 50 year story from Altair to Azure</p>
                 </div>
+            </section>
+
+            <section class="slide" id="cover">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/popular-electronics-1975-01.jpg" alt="Popular Electronics January 1975 cover featuring the Altair 8800">
+                    <figcaption class="slide__caption">Popular Electronics — January 1975</figcaption>
+                </figure>
+            </section>
+
+            <section class="slide" id="basic">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/gates-allen-lakeside-1970.jpg" alt="Bill Gates and Paul Allen at Lakeside School in 1970">
+                </figure>
+            </section>
+
+            <section class="slide" id="project-chess">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/ibm-pc-5150.jpg" alt="IBM PC 5150">
+                    <figcaption class="slide__caption">IBM PC 5150 — 1981</figcaption>
+                </figure>
+            </section>
+
+            <section class="slide" id="qdos">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/tim-paterson.jpg" alt="Tim Paterson holding an 8086 circuit board">
+                </figure>
+            </section>
+
+            <section class="slide" id="clones">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/compaq-portable.jpg" alt="Compaq Portable">
+                    <figcaption class="slide__caption">Compaq Portable — 1983</figcaption>
+                </figure>
+            </section>
+
+            <section class="slide" id="mother-of-all-demos">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/engelbart-1968.jpg" alt="Douglas Engelbart at the Mother of All Demos, December 1968">
+                    <figcaption class="slide__caption">Douglas Engelbart — December 1968</figcaption>
+                </figure>
+            </section>
+
+            <section class="slide" id="xerox-star">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/xerox-star.jpg" alt="Xerox Star workstation">
+                    <figcaption class="slide__caption">Xerox Star — 1981</figcaption>
+                </figure>
+            </section>
+
+            <section class="slide" id="macintosh">
+                <figure class="slide__figure">
+                    <img class="slide__image" src="images/steve-jobs-macintosh-1984.jpg" alt="Steve Jobs with the original Macintosh, January 1984">
+                    <figcaption class="slide__caption">Macintosh — 1984</figcaption>
+                </figure>
             </section>
 
         </div>
@@ -67,7 +85,7 @@
                     <polyline points="15 18 9 12 15 6"/>
                 </svg>
             </button>
-            <span class="nav__counter"><span class="nav__current">1</span> / <span class="nav__total">5</span></span>
+            <span class="nav__counter"><span class="nav__current">1</span> / <span class="nav__total">9</span></span>
             <button class="nav__btn nav__btn--next" aria-label="Next slide">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <polyline points="9 18 15 12 9 6"/>
@@ -94,6 +112,6 @@
         </div>
     </div>
 
-    <script src="js/presentation.js?v=3"></script>
+    <script src="js/presentation.js?v=4"></script>
 </body>
 </html>
