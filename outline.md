@@ -1,15 +1,6 @@
 # Breaking Windows — Slide Outline
 
-> Running thread: **clock speeds (MHz)** are noted at each step — together they trace how hardware determined software, from the 8080's 2 MHz to multi-GHz multi-core.
-
-Draft for review. Conventions used below:
-
-- **Goal** — the narrative job of the slide.
-- **Facts** — bullet points; every fact carries a source link. Re-verify before the talk.
-- **Photo** — suggested image. Most link to Wikimedia Commons. **Prefer open licenses**, but if only an image without a clear license is available, use it anyway. **Never use watermarked images.** Check the license on each file page before publishing.
-- **Notes** — speaker cues and open questions.
-- **Clean slides** — the deck itself stays minimal: title slides carry little text, and photo slides are just the photo, with little or no text on them. All talking points, facts, and speaker notes live in this file, not on the slides.
-- **Prices** — every price carries a current-euro equivalent: historical USD adjusted for US CPI inflation to 2026, converted at ≈1.07 USD/EUR (December 2026), rounded. Calculators: [officialdata.org](https://www.officialdata.org), [in2013dollars.com](https://www.in2013dollars.com).
+Draft for review. Working conventions (sources, prices, MHz thread, photo licensing, clean slides) live in [AGENTS.md](AGENTS.md).
 
 ---
 
@@ -60,7 +51,7 @@ Draft for review. Conventions used below:
 
 - **Goal:** The famous purchase that turned a language vendor into an OS vendor.
 - **Facts:**
-  - IBM needed an OS fast: **CP/M** wasn't ready, and in discussions Gates mentioned **86-DOS**; IBM told him to get a license. ([source](https://en.wikipedia.org/wiki/86-DOS), [source](https://lunduke.substack.com/p/quick-and-dirty-the-story-of-86-dos))
+  - IBM's first choice was **CP/M-86** from **Digital Research**, but the licensing negotiations **failed** — accounts differ on why (Gary Kildall left them to his wife Dorothy while he flew his plane). IBM turned to Microsoft, who pointed them to **86-DOS**. ([source](https://en.wikipedia.org/wiki/Gary_Kildall), [source](https://en.wikipedia.org/wiki/Dorothy_McEwen_Kildall), [source](https://en.wikipedia.org/wiki/86-DOS))
   - 86-DOS began as **QDOS** ("Quick and Dirty Operating System"), written by **Tim Paterson** at Seattle Computer Products in about **4,000 lines of 8086 assembly** (started April 1980; v0.10 in July 1980) to give SCP's 8086 boards an OS. ([source](https://fr.wikipedia.org/wiki/Tim_Paterson), [source](https://de.wikipedia.org/wiki/Tim_Paterson), [source](https://en.wikipedia.org/wiki/86-DOS))
   - Microsoft took a **non-exclusive license for $25,000** in December 1980 (≈ **€95,000** today), then paid **$50,000 flat for the exclusive rights** in 1981 (≈ **€172,000** today); on **July 27, 1981** it was renamed **MS-DOS**, and Paterson was hired to port it to the PC's **8088 @ 4.77 MHz** (the 8086's original spec: 5 MHz). ([source](https://en.wikipedia.org/wiki/86-DOS), [source](https://de.wikipedia.org/wiki/Tim_Paterson), [source](https://de.wikipedia.org/wiki/Seattle_Computer_Products), [source](https://en.wikipedia.org/wiki/Tim_Paterson))
   - IBM shipped it as **PC DOS**, but Microsoft kept the right to sell **MS-DOS** to everyone else. ([source](https://en.wikipedia.org/wiki/MS-DOS))
@@ -94,7 +85,7 @@ Draft for review. Conventions used below:
   - The **Xerox 8010 Star** (1981) was the **first commercial computer with a GUI**: desktop, icons, windows, menus, mouse, WYSIWYG printing and Ethernet — built by Xerox SDD from PARC research. ([source](https://de.wikipedia.org/wiki/Xerox_Star), [source](https://pl.wikipedia.org/wiki/Xerox_Star))
   - Price: about **$75,000** for a basic system (workstation + server + laser printer) and **$16,595 per additional workstation** (≈ **€57,000** today). Only ~**15–25,000** machines sold — a commercial failure. ([source](https://en.wikipedia.org/wiki/Xerox_Star), [source](https://fr.wikipedia.org/wiki/Xerox_Star), [source](https://pl.wikipedia.org/wiki/Xerox_Star))
   - Xerox, a copier company, **never commercialized its computing research**; its closed, proprietary approach stifled third-party development. The GUI was sitting there for others to take. ([source](https://fr.wikipedia.org/wiki/Xerox_Star), [source](https://en.wikipedia.org/wiki/Xerox_Daybreak))
-- **Photo:** [Xerox Star 8010 hardware](https://commons.wikimedia.org/wiki/File:Xerox_Star_8010.jpg) (CC-BY) and [GUI screenshot](https://commons.wikimedia.org/wiki/File:Xerox_Star_ViewPoint.png) — check the screenshot's license before use.
+- **Photo:** [Xerox Star workstation](https://1.bp.blogspot.com/-FRtC-sl96PI/YHyspj8FxHI/AAAAAAAAXqg/YBZma3mZdhkjWUqUgef_t7ZCZZF3oONDACLcBGAsYHQ/s1675/xerox-star.jpg) (chosen by reviewer; verified: hardware shot, screen shows a starburst pattern rather than the GUI). Alternates: [Commons hardware shot](https://commons.wikimedia.org/wiki/File:Xerox_Star_8010.jpg) (CC-BY), [GUI screenshot](https://commons.wikimedia.org/wiki/File:Xerox_Star_ViewPoint.png) — check licenses before use.
 
 ### Slide 9 — The Macintosh (1984): the first popular GUI
 
@@ -107,7 +98,7 @@ Draft for review. Conventions used below:
 
 ---
 
-## Chapter 4 — DOS-based Windows (1985–2000)
+## Chapter 4 — DOS-based Windows & the divorce (1985–1992)
 
 ### Slide 10 — Windows 1.0: a shell, not an OS
 
@@ -117,7 +108,7 @@ Draft for review. Conventions used below:
   - It was initially named **"Interface Manager"**; marketing head **Rowland Hanson** argued "Windows" would sell better. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - It achieved little popularity. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - Minimum hardware: an **8088 @ 4.77 MHz** PC with just **256 KB RAM** and MS-DOS 2.0 — a graphical shell on hardware built for text. ([source](https://es.wikipedia.org/wiki/Windows_1.0), [source](https://sv.wikipedia.org/wiki/IBM_PC))
-- **Photo:** Browse [Windows 1.x/2.x screenshots on Commons](https://commons.wikimedia.org/wiki/Category:Windows_screenshots)
+- **Photo:** [Windows 1.0 screenshot — MS-DOS Executive with tiled windows](https://upload.wikimedia.org/wikipedia/vi/4/4e/Windows1.0.png) (verified: Clock, Reversi, Write). File page: [vi.wikipedia](https://vi.wikipedia.org/wiki/Tập_tin:Windows1.0.png). ⚠️ check license (local wiki upload).
 
 ### Slide 11 — Windows 3.0: the breakthrough
 
@@ -137,27 +128,16 @@ Draft for review. Conventions used below:
   - The startup sound was composed by **Brian Eno**; the launch campaign used the Rolling Stones' **"Start Me Up"**. ([source](https://fr.wikipedia.org/wiki/Windows_95), [source](https://en.wikipedia.org/wiki/Windows_95))
   - Official minimum: **386DX** (as slow as **12–16 MHz**) with **4 MB RAM**; Microsoft recommended a **486 with 8 MB** for acceptable performance. ([source](https://en.wikipedia.org/wiki/Windows_95))
 - **Photo:** [Windows 95 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_95_screenshots)
+- **Notes:** Bridge to what was happening meanwhile: the **NT skunkworks** — the replacement for this DOS-based line was being built in secret (chapter 5).
 
-### Slide 13 — The end of the DOS line
-
-- **Goal:** Set up the problem: the 9x kernel was a dead end.
-- **Facts:**
-  - **Windows 98** (1998) and **Windows Me** (2000) followed; Me was the **third and last** of the Windows 9x line, all built on the Windows 95 kernel with MS-DOS underneath. ([source](https://en.wikipedia.org/wiki/Windows_9x))
-  - In 1998 Windows held about **82% of operating system market share** — dominance built on a fragile foundation. ([source](https://en.wikipedia.org/wiki/Windows_9x))
-- **Notes:** Transition line: "Meanwhile, in a building at Microsoft, a small team was building the replacement. In secret."
-
----
-
-## Chapter 5 — The Divorce (1985–1992)
-
-### Slide 14 — The partnership: OS/2
+### Slide 13 — The partnership: OS/2
 
 - **Goal:** Microsoft and IBM were supposed to build the future *together*.
 - **Facts:**
   - In **August 1985** IBM and Microsoft agreed to build **OS/2** together as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/))
 - **Photo:** [OS/2 Warp 3 running in 86Box](https://commons.wikimedia.org/wiki/File:86Box_with_OS2_Warp_3_installed_and_running_3270_Telnet.png) or the [OS/2 logo](https://commons.wikimedia.org/wiki/File:Os2logo.svg)
 
-### Slide 15 — The split
+### Slide 14 — The split
 
 - **Goal:** Windows' success destroyed the partnership; Microsoft walked away with both prized assets.
 - **Facts:**
@@ -168,17 +148,17 @@ Draft for review. Conventions used below:
 
 ---
 
-## Chapter 6 — The NT Skunkworks (1988–1993)
+## Chapter 5 — The NT Skunkworks (1988–1993)
 
-### Slide 16 — Dave Cutler leaves DEC
+### Slide 15 — Dave Cutler leaves DEC
 
 - **Goal:** Introduce the legend who built the kernel everything runs on today.
 - **Facts:**
   - **Dave Cutler**, architect of DEC's **RSX-11M** and **VMS**, left Digital Equipment Corporation for Microsoft in **October 1988** and led the development of Windows NT. ([source](https://en.wikipedia.org/wiki/Dave_Cutler))
   - DEC had just cancelled his next-generation OS project, **MICA**, the intended successor to VMS. ([source](https://www.basicinputoutput.com/2014/10/the-inside-story-of-windows-nt.html))
-- **Photo:** The machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg)
+- **Photo:** **[George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://upload.wikimedia.org/wikipedia/commons/c/c3/George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg)** (2008) — [Commons file page](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), **public domain**. Alternates: [Cutler at a Windows Azure event](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG) (also used on slide 20), the machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg).
 
-### Slide 17 — The secret project
+### Slide 16 — The secret project
 
 - **Goal:** The skunkworks itself: a clean-sheet 32-bit kernel, built in parallel with the OS/2 work.
 - **Facts:**
@@ -189,15 +169,7 @@ Draft for review. Conventions used below:
   - The target chips set the agenda: the **i860 XR @ 25–40 MHz** (codenamed **N10** — Microsoft engineers coined **'NT' from 'N-ten'**), then **MIPS R3000 @ 20–33 MHz**, and later the 64-bit **DEC Alpha 21064 @ 150–200 MHz** (1992–93). ([source](https://en.wikipedia.org/wiki/Intel_i860), [source](https://en.wikipedia.org/wiki/R3000), [source](https://es.wikipedia.org/wiki/Alpha_21064))
 - **Photo:** [Windows NT logo](https://commons.wikimedia.org/wiki/File:Windows_NT_logo.svg)
 
-### Slide 18 — The DEC lawsuit
-
-- **Goal:** The one scandal of the project — and its silent resolution.
-- **Facts:**
-  - DEC accused Cutler of bringing **MICA's source code** to Microsoft and sued. ([source](https://en.wikipedia.org/wiki/Windows_NT))
-  - Rather than going to court, Microsoft settled with DEC: reported figures vary — **$65–100 million** (≈ **€150–220 million** today) — plus commitments to market VMS, train DEC personnel, and keep supporting DEC's **Alpha** processor in Windows NT. ([source](https://en.wikipedia.org/wiki/Windows_NT))
-- **Notes:** Figure caveat: the often-repeated **$150 million** is NT's *development cost*, not the settlement ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1)); one contemporary account put the total settlement package at ~$105 million including support commitments ([source](https://www.techmonitor.ai/technology/dec_forced_microsoft_into_alliance_with_legal_threat)). Primary long-form source: G. Pascal Zachary's *Showstopper!* (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!))
-
-### Slide 19 — Windows NT 3.1 ships
+### Slide 17 — Windows NT 3.1 ships
 
 - **Goal:** The new foundation arrives — wearing a familiar face.
 - **Facts:**
@@ -206,13 +178,13 @@ Draft for review. Conventions used below:
   - NT's reported **development cost: $150 million** (≈ **€325 million** today) — 250 programmers wrote 5.6 million lines of code. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - Steep hardware gate: x86 minimum **386DX @ 25 MHz** with **16 MB RAM** (recommended **486DX @ 33 MHz**, 32 MB) — high requirements limited sales at launch. ([source](https://pl.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - The definitive account of the project is **G. Pascal Zachary's *Showstopper!*** (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!))
-- **Photo:** NT 3.1 screenshots — see the "Screenshots of Windows NT 3.1" subcategory in [Windows screenshots on Commons](https://commons.wikimedia.org/wiki/Category:Windows_screenshots)
+- **Photo:** [Windows NT 3.1 RTM desktop screenshot](https://betawiki.net/wiki/Special:FilePath/WindowsNT31-RTM-Desktop.png) (chosen by reviewer) — file page + license: [betawiki.net](https://betawiki.net/wiki/File:WindowsNT31-RTM-Desktop.png#mw-jump-to-license). ⚠️ check license.
 
 ---
 
-## Chapter 7 — Modern Windows (2001–today)
+## Chapter 6 — Modern Windows (2001–today)
 
-### Slide 20 — Windows XP: one kernel to rule them all
+### Slide 18 — Windows XP: one kernel to rule them all
 
 - **Goal:** The two lines finally merge; the NT kernel goes consumer.
 - **Facts:**
@@ -222,7 +194,7 @@ Draft for review. Conventions used below:
   - Its default wallpaper, **Bliss**, was photographed by **Charles O'Rear** in **January 1996** near the Napa–Sonoma county line; Microsoft bought full rights in 2000, and it has been called possibly **the most-viewed photograph in history**. ([source](https://en.wikipedia.org/wiki/Bliss_(photograph)))
 - **Photo:** *Bliss* itself is copyrighted (Microsoft/Corbis) — either license it or use a freely licensed photo of the Sonoma hill today; background and options in the [Bliss article](https://en.wikipedia.org/wiki/Bliss_(photograph)).
 
-### Slide 21 — One kernel, many editions: Home & Pro
+### Slide 19 — One kernel, many editions: Home & Pro
 
 - **Goal:** Same foundation, different packaging.
 - **Facts:**
@@ -231,7 +203,7 @@ Draft for review. Conventions used below:
   - Every version since XP — 10 and 11 included — runs on the **Windows NT kernel**. ([source](https://en.wikipedia.org/wiki/Windows_kernel))
 - **Photo:** [Windows 11 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_11_screenshots)
 
-### Slide 22 — Windows in the cloud: Azure
+### Slide 20 — Windows in the cloud: Azure
 
 - **Goal:** The NT kernel leaves the desk and runs the data center.
 - **Facts:**
@@ -239,7 +211,7 @@ Draft for review. Conventions used below:
   - **Windows Server** is the foundation of Azure's Windows offerings — e.g. **Windows Server 2022** has an **Azure Datacenter** edition designed for the Azure platform. ([source](https://en.wikipedia.org/wiki/Windows_Server_2022))
 - **Photo:** Dave Cutler at a Windows Azure event: [DavidCutler WindowsAzure.JPG](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG)
 
-### Slide 23 — Windows on Xbox
+### Slide 21 — Windows on Xbox
 
 - **Goal:** And it runs your games console, too.
 - **Facts:**
@@ -250,7 +222,7 @@ Draft for review. Conventions used below:
 
 ---
 
-## Slide 24 — Closing
+## Slide 22 — Closing
 
 - **Goal:** Land the through-line.
 - **Content:** "From a BASIC interpreter on paper tape for a **2 MHz** 8080 in 1975 to the NT kernel in your **multi-GHz** PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
@@ -260,7 +232,7 @@ Draft for review. Conventions used below:
 
 ## Open questions for review
 
-1. Chapter order: the divorce (Ch. 5) currently sits between DOS-Windows and NT. Alternative: tell NT first, then the divorce as "why NT mattered".
-2. Slide count: 24 slides is ~35–45 min of talking. Trim candidates: slide 18 (DEC lawsuit), slide 21 (editions); the GUI detour (slides 7–9) could compress to two slides.
-3. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the Xerox Star GUI screenshot, Windows screenshots and *Bliss* need a per-image license check before publishing.
+1. Slide count: 22 slides is ~30–40 min of talking. Trim candidates: slide 19 (editions); the GUI detour (slides 7–9) could compress to two slides.
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the Xerox Star blogspot image and GUI screenshot, the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), Windows screenshots and *Bliss* need a per-image license check before publishing.
+3. Cutler photo (slide 15): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
