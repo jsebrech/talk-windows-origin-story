@@ -1,4 +1,4 @@
-# The Doors into Windows — Slide Outline
+# Breaking Windows — Slide Outline
 
 > Running thread: **clock speeds (MHz)** are noted at each step — together they trace how hardware determined software, from the 8080's 2 MHz to multi-GHz multi-core.
 
@@ -16,7 +16,7 @@ Draft for review. Conventions used below:
 ## Slide 1 — Title
 
 - **Goal:** Hook: like all great stories, the Windows origin story is long and sordid, of heroes and villains, and begins with the humblest of beginnings.
-- **Content:** Title "The Doors into Windows", subtitle "From Altair to Azure, the 50 year story of one OS".
+- **Content:** Title "Breaking Windows", subtitle "The 50 year story from Altair to Azure".
 - **Photo:** Classic waving Windows flag (1992–2001 era): [Windows Logo (1992-2001).svg](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg)
 
 ---
