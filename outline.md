@@ -54,7 +54,7 @@ Draft for review. Conventions used below:
   - IBM developed its personal computer in a skunkworks codenamed **Project Chess**, with funding and authority to do "whatever was needed" in the given timeframe; the **IBM PC (model 5150)** was announced **August 12, 1981**. ([source](https://en.wikipedia.org/wiki/IBM_Personal_Computer))
   - The rush forced shortcuts: **off-the-shelf parts** — **Intel 8088 @ 4.77 MHz** (double the Altair's 2 MHz, still an 8-bit external bus) — an outside operating system, and publicly documented hardware. Only the **BIOS** was proprietary. ([source](https://en.wikipedia.org/wiki/IBM_Personal_Computer), [source](https://sv.wikipedia.org/wiki/IBM_PC), [source](https://en.wikipedia.org/wiki/BIOS))
   - That made it an **accidentally open platform**: once the BIOS could be clean-room reverse-engineered, anyone could build a compatible machine. ([source](https://en.wikipedia.org/wiki/BIOS), [source](https://en.wikipedia.org/wiki/IBM_PC_compatible))
-- **Photo:** Better IBM PC photo wanted (current Wikimedia shots disliked). Options: [Smithsonian IBM PC 5150 object photos](https://americanhistory.si.edu/collections/object/nmah_1323282), [CHM "This Day in History"](https://www.computerhistory.org/tdih/august/12/), or [Commons CC-BY alternative](https://commons.wikimedia.org/wiki/File:IBM_PC_5150_(1).jpg). Current: [IBM PC 5150 with green monitor](https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg).
+- **Photo:** Smithsonian National Museum of American History object photos of the IBM PC 5150 (chosen): [processor](https://americanhistory.si.edu/collections/object/nmah_1323282), [monitor](https://americanhistory.si.edu/collections/object/nmah_1323278), [keyboard](https://americanhistory.si.edu/collections/object/nmah_1323279). Alternates: [CHM "This Day in History"](https://www.computerhistory.org/tdih/august/12/), [Commons CC-BY shot](https://commons.wikimedia.org/wiki/File:IBM_PC_5150_(1).jpg), previous [green-monitor photo](https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg).
 
 ### Slide 5 — Gates buys QDOS: the $50,000 deal that made Microsoft an OS vendor
 
@@ -64,7 +64,7 @@ Draft for review. Conventions used below:
   - 86-DOS began as **QDOS** ("Quick and Dirty Operating System"), written by **Tim Paterson** at Seattle Computer Products in about **4,000 lines of 8086 assembly** (started April 1980; v0.10 in July 1980) to give SCP's 8086 boards an OS. ([source](https://fr.wikipedia.org/wiki/Tim_Paterson), [source](https://de.wikipedia.org/wiki/Tim_Paterson), [source](https://en.wikipedia.org/wiki/86-DOS))
   - Microsoft took a **non-exclusive license for $25,000** in December 1980 (≈ **€95,000** today), then paid **$50,000 flat for the exclusive rights** in 1981 (≈ **€172,000** today); on **July 27, 1981** it was renamed **MS-DOS**, and Paterson was hired to port it to the PC's **8088 @ 4.77 MHz** (the 8086's original spec: 5 MHz). ([source](https://en.wikipedia.org/wiki/86-DOS), [source](https://de.wikipedia.org/wiki/Tim_Paterson), [source](https://de.wikipedia.org/wiki/Seattle_Computer_Products), [source](https://en.wikipedia.org/wiki/Tim_Paterson))
   - IBM shipped it as **PC DOS**, but Microsoft kept the right to sell **MS-DOS** to everyone else. ([source](https://en.wikipedia.org/wiki/MS-DOS))
-- **Photo:** Tim Paterson portrait — ⚠️ **no open-license portrait exists** (none on Wikipedia/Commons; his old company domain is parked). Options: a press/interview photo supplied by you (©, permitted per convention), or substitute the hardware he built (SCP 8086 board / 86-DOS listings). See open questions.
+- **Photo:** [Tim Paterson holding an 8086 circuit board](https://msdos.club/wp-content/uploads/2020/10/tim_paterson.jpg) — source page: [MS-DOS Club, "Seattle Computer Products – QDOS"](https://msdos.club/historia-del-ms-dos-parte-4/) (chosen by reviewer; verified: man at a desk pointing at a chip on a board). ⚠️ © unknown, not open license (permitted per convention; no open portrait exists).
 
 ### Slide 6 — The clones: IBM's open platform becomes Microsoft's meteoric success
 
@@ -262,7 +262,5 @@ Draft for review. Conventions used below:
 
 1. Chapter order: the divorce (Ch. 5) currently sits between DOS-Windows and NT. Alternative: tell NT first, then the divorce as "why NT mattered".
 2. Slide count: 24 slides is ~35–45 min of talking. Trim candidates: slide 18 (DEC lawsuit), slide 21 (editions); the GUI detour (slides 7–9) could compress to two slides.
-3. Photo licensing: the Popular Electronics cover, the Xerox Star GUI screenshot, Windows screenshots and *Bliss* need a per-image license check before publishing.
-4. **IBM PC photo (slide 4):** current Wikimedia shots disliked — pick from the Smithsonian/CHM/alternate Commons options linked on the slide.
-5. **Paterson portrait (slide 5):** no open-license portrait exists — supply one, or approve a hardware substitute.
-6. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
+3. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the Xerox Star GUI screenshot, Windows screenshots and *Bliss* need a per-image license check before publishing.
+4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
