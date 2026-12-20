@@ -1,5 +1,7 @@
 # The Doors into Windows — Slide Outline
 
+> Running thread: **clock speeds (MHz)** are noted at each step — together they trace how hardware determined software, from the 8080's 2 MHz to multi-GHz multi-core.
+
 Draft for review. Conventions used below:
 
 - **Goal** — the narrative job of the slide.
@@ -26,7 +28,7 @@ Draft for review. Conventions used below:
 - **Goal:** Show how tiny the beginning was: a kit computer on a magazine cover.
 - **Facts:**
   - The Altair 8800, built by MITS in Albuquerque, appeared on the cover of the **January 1975 issue of Popular Electronics** — the first commercially successful personal computer. ([source](https://en.wikipedia.org/wiki/Altair_8800))
-  - It was sold as a kit for about **$400** (≈ **€2,300** today; about $600 assembled, ≈ **€3,500** today), based on the Intel 8080 CPU, with 256 bytes of RAM and no screen — just switches and LEDs on the front panel. ([source](https://fr.wikipedia.org/wiki/Altair_8800))
+  - It was sold as a kit for about **$400** (≈ **€2,300** today; about $600 assembled, ≈ **€3,500** today), based on the **Intel 8080 @ 2 MHz** (8-bit), with 256 bytes of RAM and no screen — just switches and LEDs on the front panel. ([source](https://fr.wikipedia.org/wiki/Altair_8800))
 - **Photo:** Ed Roberts (MITS founder) with the Altair 8800: [Computer History Museum](https://www.computerhistory.org/revolution/personal-computers/17/312/1143) — ⚠️ © CHM, not open license (permitted per convention when no open alternative fits). Open-license fallbacks: [front panel close-up](https://commons.wikimedia.org/wiki/File:MITS_Altair_8800_Front_Panel.jpg), [Altair 8800b system](https://commons.wikimedia.org/wiki/File:Altair_8800b_Computer.jpg).
 
 ### Slide 3 — Two friends write a BASIC
@@ -58,6 +60,7 @@ Draft for review. Conventions used below:
 - **Facts:**
   - IBM developed its personal computer in a skunkworks project codenamed **Project Chess** and announced the **IBM PC (model 5150) on August 12, 1981**. ([source](https://en.wikipedia.org/wiki/IBM_Personal_Computer), [source](https://lunduke.substack.com/p/quick-and-dirty-the-story-of-86-dos))
   - Unusually for IBM, it used **off-the-shelf parts** — including the Intel 8088 CPU and an outside operating system — which later enabled the clone industry. ([source](https://en.wikipedia.org/wiki/IBM_Personal_Computer))
+  - The hardware: **Intel 8088 @ 4.77 MHz** — about double the Altair's 2 MHz, but still an 8-bit external bus. ([source](https://sv.wikipedia.org/wiki/IBM_PC), [source](https://en.wikipedia.org/wiki/IBM_Personal_Computer))
 - **Photo:** [IBM PC 5150 with green monochrome monitor](https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg) (CC-BY-SA), or the [1981 motherboard](https://commons.wikimedia.org/wiki/File:IBM_PC_Motherboard_(1981).jpg)
 
 ### Slide 6 — The operating system gap
@@ -75,6 +78,7 @@ Draft for review. Conventions used below:
   - 86-DOS started as **QDOS** ("Quick and Dirty Operating System"), written by **Tim Paterson** at **Seattle Computer Products**. ([source](https://en.wikipedia.org/wiki/86-DOS))
   - Microsoft took a **non-exclusive license for $25,000 in December 1980** (≈ **€95,000** today), then **hired Paterson in May 1981** to port the system to the IBM PC's slower, cheaper **Intel 8088**. ([source](https://en.wikipedia.org/wiki/86-DOS))
   - On **July 27, 1981** Microsoft acquired full rights and renamed it **MS-DOS**. ([source](https://en.wikipedia.org/wiki/Tim_Paterson))
+  - Hardware shaped the port: 86-DOS was written for **8086** systems (SCP shipped 8086 S-100 boards from November 1979; the 8086's original spec topped out at **5 MHz**, later 10 MHz). The PC's **8088 @ 4.77 MHz** ran the same instruction set, but over an **8-bit external bus**. ([source](https://en.wikipedia.org/wiki/Intel_8086), [source](https://sv.wikipedia.org/wiki/Intel_8086))
   - IBM shipped it as **PC DOS** with its PCs, but Microsoft kept the right to sell **MS-DOS** to everyone else — the clause that let Microsoft outgrow IBM. ([source](https://en.wikipedia.org/wiki/MS-DOS))
 - **Photo:** Tim Paterson's work preserved at the Computer History Museum (MS-DOS source code release) — link the [86-DOS article](https://en.wikipedia.org/wiki/86-DOS) for references; or reuse the 5150 photo.
 
@@ -89,6 +93,7 @@ Draft for review. Conventions used below:
   - **Windows 1.0** shipped on **November 20, 1985** for **$99** (≈ **€290** today). It was not a complete operating system but an **"operating environment"** extending MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://www.computerhope.com/history/windows.htm))
   - It was initially named **"Interface Manager"**; marketing head **Rowland Hanson** argued "Windows" would sell better. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - It achieved little popularity. ([source](https://en.wikipedia.org/wiki/Windows_9x))
+  - Minimum hardware: an **8088 @ 4.77 MHz** PC with just **256 KB RAM** and MS-DOS 2.0 — a graphical shell on hardware built for text. ([source](https://es.wikipedia.org/wiki/Windows_1.0), [source](https://sv.wikipedia.org/wiki/IBM_PC))
 - **Photo:** Browse [Windows 1.x/2.x screenshots on Commons](https://commons.wikimedia.org/wiki/Category:Windows_screenshots)
 
 ### Slide 9 — Windows 3.0: the breakthrough
@@ -97,6 +102,7 @@ Draft for review. Conventions used below:
 - **Facts:**
   - **Windows 3.0** was released on **May 22, 1990** and scored a significant success, adding **virtual memory** and better multitasking of old DOS software. ([source](https://www.computerhope.com/history/windows.htm), [source](https://en.wikipedia.org/wiki/Windows_9x))
   - Windows 3.1 followed on **April 6, 1992**, dropping real-mode support. ([source](https://en.wikipedia.org/wiki/Windows_9x))
+  - Each mode mapped to a CPU class: real mode on 8088, standard mode on the **80286** (IBM PC/AT, **6 MHz**, 1984), and full **386 enhanced mode with virtual memory** only on the 32-bit **80386** — first shipped in Compaq's **Deskpro 386 @ 16 MHz** (1986). ([source](https://en.wikipedia.org/wiki/Windows_3.0), [source](https://pl.wikipedia.org/wiki/IBM_PC/AT), [source](https://en.wikipedia.org/wiki/Compaq_Deskpro_386))
 - **Photo:** [Windows 3.1 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_3.1_screenshots)
 
 ### Slide 10 — Windows 95: the phenomenon
@@ -106,6 +112,7 @@ Draft for review. Conventions used below:
   - **Windows 95** reached retail on **August 24, 1995** and sold **over one million copies within four days**. ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://www.computerhope.com/history/windows.htm))
   - It introduced the **Start menu, taskbar, Windows Explorer**, long filenames and **Plug and Play**, and moved to a **32-bit preemptive** architecture — while still booting from MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://fr.wikipedia.org/wiki/Windows_95))
   - The startup sound was composed by **Brian Eno**; the launch campaign used the Rolling Stones' **"Start Me Up"**. ([source](https://fr.wikipedia.org/wiki/Windows_95), [source](https://en.wikipedia.org/wiki/Windows_95))
+  - Official minimum: **386DX** (as slow as **12–16 MHz**) with **4 MB RAM**; Microsoft recommended a **486 with 8 MB** for acceptable performance. ([source](https://en.wikipedia.org/wiki/Windows_95))
 - **Photo:** [Windows 95 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_95_screenshots)
 
 ### Slide 11 — The end of the DOS line
@@ -156,6 +163,7 @@ Draft for review. Conventions used below:
   - It was designed to be **portable across CPU architectures** via a **Hardware Abstraction Layer (HAL)** — x86, MIPS, DEC Alpha. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - The **x86 port happened as a skunkworks within the skunkworks**: engineers did it on **weekends and evenings** because Cutler had "less than zero interest" in x86. ([source](https://neilrieck.net/docs/Windows-NT_is_VMS_re-implemented.html))
   - The project was first called **"NT OS"** / **"NT OS/2"** — a trace survives in today's kernel filename **ntoskrnl.exe**. ([source](https://it.wikipedia.org/wiki/Windows_NT_3.1))
+  - The target chips set the agenda: the **i860 XR @ 25–40 MHz** (codenamed **N10** — Microsoft engineers coined **'NT' from 'N-ten'**), then **MIPS R3000 @ 20–33 MHz**, and later the 64-bit **DEC Alpha 21064 @ 150–200 MHz** (1992–93). ([source](https://en.wikipedia.org/wiki/Intel_i860), [source](https://en.wikipedia.org/wiki/R3000), [source](https://es.wikipedia.org/wiki/Alpha_21064))
 - **Photo:** [Windows NT logo](https://commons.wikimedia.org/wiki/File:Windows_NT_logo.svg)
 
 ### Slide 16 — The DEC lawsuit
@@ -173,6 +181,7 @@ Draft for review. Conventions used below:
   - **Windows NT 3.1** was released on **July 27, 1993**, using the **Windows 3.1 interface** over an entirely new kernel. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - The new kernel brought **preemptive multitasking**, the **NTFS** file system, and **native Unicode**. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - NT's reported **development cost: $150 million** (≈ **€325 million** today) — 250 programmers wrote 5.6 million lines of code. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
+  - Steep hardware gate: x86 minimum **386DX @ 25 MHz** with **16 MB RAM** (recommended **486DX @ 33 MHz**, 32 MB) — high requirements limited sales at launch. ([source](https://pl.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - The definitive account of the project is **G. Pascal Zachary's *Showstopper!*** (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!))
 - **Photo:** NT 3.1 screenshots — see the "Screenshots of Windows NT 3.1" subcategory in [Windows screenshots on Commons](https://commons.wikimedia.org/wiki/Category:Windows_screenshots)
 
@@ -186,6 +195,7 @@ Draft for review. Conventions used below:
 - **Facts:**
   - **Windows XP** shipped on **October 25, 2001**, the **first consumer Windows not based on the Windows 95 kernel or MS-DOS**. ([source](https://en.wikipedia.org/wiki/Windows_XP))
   - It was the result of project **"Whistler"**, which unified the consumer and business Windows lines on the **NT kernel**. ([source](https://en.wikipedia.org/wiki/Windows_XP))
+  - By 2001 the minimum was a **233 MHz** CPU with **64 MB RAM** (recommended **300 MHz**, 128 MB) — over 100× the Altair's clock speed. ([source](https://en.wikipedia.org/wiki/Windows_XP))
   - Its default wallpaper, **Bliss**, was photographed by **Charles O'Rear** in **January 1996** near the Napa–Sonoma county line; Microsoft bought full rights in 2000, and it has been called possibly **the most-viewed photograph in history**. ([source](https://en.wikipedia.org/wiki/Bliss_(photograph)))
 - **Photo:** *Bliss* itself is copyrighted (Microsoft/Corbis) — either license it or use a freely licensed photo of the Sonoma hill today; background and options in the [Bliss article](https://en.wikipedia.org/wiki/Bliss_(photograph)).
 
@@ -193,7 +203,7 @@ Draft for review. Conventions used below:
 
 - **Goal:** Same foundation, different packaging.
 - **Facts:**
-  - **Windows 10** (July 2015) was delivered "as a service" with continuous feature updates; **Windows 11** (October 2021) centered the taskbar and raised hardware requirements to **TPM 2.0 and Secure Boot**. ([source](https://en.wikipedia.org/wiki/Windows_10), [source](https://en.wikipedia.org/wiki/Windows_11))
+  - **Windows 10** (July 2015) was delivered "as a service" with continuous feature updates; **Windows 11** (October 2021) centered the taskbar and raised the hardware floor to **1 GHz dual-core 64-bit**, 4 GB RAM, **TPM 2.0 and Secure Boot** — software now gating on hardware security features, not just speed. ([source](https://en.wikipedia.org/wiki/Windows_10), [source](https://en.wikipedia.org/wiki/Windows_11), [source](https://sv.wikipedia.org/wiki/Windows_11))
   - **Home vs Pro**: Pro adds business and power-user features such as **BitLocker** encryption, domain join, Remote Desktop hosting and **Hyper-V** virtualization — all on the same NT kernel as Home. ([source](https://en.wikipedia.org/wiki/Windows_11), [source](https://en.wikipedia.org/wiki/BitLocker))
   - Every version since XP — 10 and 11 included — runs on the **Windows NT kernel**. ([source](https://en.wikipedia.org/wiki/Windows_kernel))
 - **Photo:** [Windows 11 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_11_screenshots)
@@ -212,6 +222,7 @@ Draft for review. Conventions used below:
 - **Facts:**
   - The **Xbox One** (2013) based its OS on **Windows 8 Core**, part of Microsoft's "Windows Everywhere" approach. ([source](https://en.wikipedia.org/wiki/Xbox_system_software))
   - Its host OS was an optimized version of Microsoft's **Hyper-V** virtualization host; **Cutler joined the Xbox team in 2012** and worked on it. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [source](https://www.zdnet.com/article/microsofts-xbox-one-whats-windows-got-to-do-with-it/))
+  - Console silicon: the Xbox One's **8-core AMD Jaguar @ 1.75 GHz** — the NT-derived host OS on custom console hardware. ([source](https://fr.wikipedia.org/wiki/Jaguar_(microarchitecture)), [source](https://en.wikipedia.org/wiki/Xbox_One))
 - **Photo:** [Xbox One console](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg)
 
 ---
@@ -219,7 +230,7 @@ Draft for review. Conventions used below:
 ## Slide 22 — Closing
 
 - **Goal:** Land the through-line.
-- **Content:** "From a BASIC interpreter on paper tape in 1975 to the kernel in your PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
+- **Content:** "From a BASIC interpreter on paper tape for a **2 MHz** 8080 in 1975 to the NT kernel in your **multi-GHz** PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
 - **Photo:** Reuse the title slide's classic waving Windows flag to bookend the story.
 
 ---
