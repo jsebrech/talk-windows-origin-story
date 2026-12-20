@@ -28,6 +28,10 @@ body {
     color: var(--color-text);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
 }
 
 .presentation {
@@ -58,13 +62,14 @@ body {
     opacity: 0;
     visibility: hidden;
     transform: translateX(40px);
-    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s;
 }
 
 .slide.active {
     opacity: 1;
     visibility: visible;
     transform: translateX(0);
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s;
 }
 
 .slide.prev {
@@ -182,6 +187,8 @@ body {
     justify-content: center;
     border-radius: 4px;
     transition: background 0.15s, color 0.15s;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
 }
 
 .nav__btn:hover {
@@ -202,6 +209,7 @@ body {
 .nav__btn svg {
     width: 20px;
     height: 20px;
+    pointer-events: none;
 }
 
 .nav__counter {
@@ -263,6 +271,7 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
     .slide,
+    .slide.active,
     .progress__bar {
         transition: none;
     }
