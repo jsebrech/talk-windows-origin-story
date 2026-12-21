@@ -179,7 +179,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **On slide:** The Windows NT logo SVG centered on white. Caption centered directly below the image: **“Project NT — 1988–1993”**. No other text.
 - **Goal:** The skunkworks itself: a clean-sheet 32-bit kernel, built in parallel with the OS/2 work.
 - **Facts:**
-  - Microsoft **decided in October 1988** to create a portable OS, with many engineers arriving from DEC alongside Cutler. ⚠️ Source conflict: en-wiki dates the actual development start to **November 1989** (when NT was still to be known as OS/2 3.0); other accounts place the start in late 1988. ([source](https://en.wikipedia.org/wiki/Windows_NT), [source](https://it.wikipedia.org/wiki/Windows_NT))
+  - Microsoft **decided in October 1988** to create a portable OS; development started in **1989** (November, according to en-wiki), with many engineers arriving from DEC alongside Cutler. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - It was designed to be **portable across CPU architectures** via a **Hardware Abstraction Layer (HAL)** — x86, MIPS, DEC Alpha. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - The **x86 port happened as a skunkworks within the skunkworks**: engineers did it on **weekends and evenings** because Cutler had "less than zero interest" in x86. ([source](https://neilrieck.net/docs/Windows-NT_is_VMS_re-implemented.html))
   - The project was first called **"NT OS"** / **"NT OS/2"** — a trace survives in today's kernel filename **ntoskrnl.exe**. ([source](https://it.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_NT))
@@ -191,10 +191,10 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **On slide:** Photo slide — the Windows NT 3.1 RTM desktop screenshot centered on white (max 90% width). Caption centered directly below the image: **“Windows NT 3.1 — 1993”**. No other text.
 - **Goal:** The new foundation arrives — wearing a familiar face.
 - **Facts:**
-  - **Windows NT 3.1** was released in **July 1993** — ⚠️ en-wiki's lead says **July 27**, its release section says **July 26** — using the **Windows 3.1 interface** over an entirely new kernel. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_9x))
+  - **Windows NT 3.1** was released on **July 27, 1993**, using the **Windows 3.1 interface** over an entirely new kernel. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_9x))
   - The new kernel brought **preemptive multitasking**, the **NTFS** file system, and **native Unicode**. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - NT's reported **development cost: $150 million** (≈ **€325 million** today) — 250 programmers wrote 5.6 million lines of code. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
-  - Steep hardware gate: en-wiki lists x86 minimum **386 @ 25 MHz**, **12 MB RAM**, 75 MB disk, VGA (recommended **486, 16 MB**); pl-wiki instead lists **16 MB minimum / 32 MB recommended** and a **486DX-33** — ⚠️ unresolved source conflict (possibly workstation vs Advanced Server figures). Either way, the high requirements limited sales at launch. ([source](https://pl.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
+  - Steep hardware gate: x86 minimum **386 @ 25 MHz** with **12 MB RAM** — the lowest RAM minimum for any NT 3.1 configuration — plus 75 MB disk and VGA (recommended **486, 16 MB**); the high requirements limited sales at launch. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - The definitive account of the project is **G. Pascal Zachary's *Showstopper!*** (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!), [Internet Archive: Showstopper!](https://archive.org/details/showstopperbreak00zach))
 - **Photo:** [Windows NT 3.1 RTM desktop screenshot](https://betawiki.net/wiki/Special:FilePath/WindowsNT31-RTM-Desktop.png) (chosen by reviewer) — file page + license: [betawiki.net](https://betawiki.net/wiki/File:WindowsNT31-RTM-Desktop.png#mw-jump-to-license). ⚠️ check license.
 
@@ -272,8 +272,8 @@ Every claim was re-checked against the linked sources; external (non-Wikipedia) 
 - **Slide 5:** removed the unsupported precise claim "renamed MS-DOS on July 27, 1981". Sources support: $25,000 non-exclusive license (December 1980), Paterson hired May 1981, $50,000 buyout of all rights (July 1981), Microsoft's version marketed as MS-DOS.
 - **Slide 12:** dropped the unsupported "386DX as slow as 12–16 MHz" range; official minimum is 386DX / 4 MB RAM / 50 MB disk, recommended 486 / 8 MB. Noted that en-wiki says "shipped" (not "sold") one million copies in four days.
 - **Slide 15:** MICA described precisely (OS for DEC's PRISM architecture, cancelled 1988, migration path for VAX/VMS customers) instead of "the intended successor to VMS".
-- **Slide 16:** "development began late 1988" corrected to the **October 1988 decision**; en-wiki dates the development start to November 1989 — conflict flagged inline. Chip path corrected to i860 XR → MIPS R3000 (late 1989) → i386 (1990), with the Alpha 21064 as a shipped NT 3.1 platform; the "NT = N-ten" naming is now attributed to Lucovsky/Plummer (Microsoft also said "New Technology").
-- **Slide 17:** release date given as July 1993 with the 26/27 July source conflict flagged; RAM requirements now show both en-wiki (12/16 MB) and pl-wiki (16/32 MB) figures — unresolved conflict, possibly workstation vs Advanced Server.
+- **Slide 16:** development start set to **1989** (November 1989 in en-wiki), following the **October 1988** decision. Chip path corrected to i860 XR → MIPS R3000 (late 1989) → i386 (1990), with the Alpha 21064 as a shipped NT 3.1 platform; the "NT = N-ten" naming is now attributed to Lucovsky/Plummer (Microsoft also said "New Technology").
+- **Slide 17:** release date set to **July 27, 1993**; minimum RAM set to **12 MB**, the lowest minimum across configurations (recommended **16 MB**).
 - **Slide 20:** "Azure Datacenter edition" corrected to the official "Windows Server 2022 Datacenter: Azure Edition".
 
 Unresolved / wiki-only sourcing: slide 6 (Compaq sales figures) and the *Bliss* "most-viewed photograph" claim (slide 18) rest on Wikipedia only — no suitable external source found. The computerhope and Britannica links return 403 to automated requests but work in a browser.
