@@ -13,7 +13,7 @@ For the Windows 3.0 screenshot: **Used with permission from Microsoft.** The ima
 ## Chapter 5 image credits
 
 - **Dave Cutler:** [George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), photographed by Ryan K. Morris on 29 September 2008. Public domain as a US federal government work; saved at 1280×850 as `images/dave-cutler-2008.jpg`.
-- **Windows NT 3.1:** [Program Manager desktop](https://winworldpc.com/screenshot/c3ade284-a216-6424-6b11-c3a4e284a2ef/ea046321-eaeb-11e7-a562-fa163e9022f0) via [WinWorld](https://winworldpc.com/product/windows-nt-3x/31), saved unmodified as `images/windows-nt-3.1-desktop-640.png` (640×480). Replaces the previous 400×300 Wikipedia image (`images/windows-nt-3.1-desktop.png`, now unused), which rendered too small — Wikipedia deliberately limits this non-free screenshot to 400×300. No watermark. **Used with permission from Microsoft** (educational use; resizing permitted, no other alteration).
+- **Windows NT 3.1:** [Program Manager desktop](https://winworldpc.com/screenshot/c3ade284-a216-6424-6b11-c3a4e284a2ef/ea046321-eaeb-11e7-a562-fa163e9022f0) via [WinWorld](https://winworldpc.com/product/windows-nt-3x/31), saved unmodified as `images/windows-nt-3.1-desktop-640.png` (640×480). Replaces the previous 400×300 Wikipedia image (since removed), which rendered too small — Wikipedia deliberately limits this non-free screenshot to 400×300. No watermark. **Used with permission from Microsoft** (educational use; resizing permitted, no other alteration).
 
 ## Chapter 6 image credits
 
