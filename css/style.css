@@ -379,12 +379,6 @@ body {
     font-size: 24px;
 }
 
-.timeline__convergence {
-    fill: var(--color-accent);
-    font-size: 22px;
-    font-weight: 600;
-}
-
 .timeline__arrow {
     fill: none;
     stroke: var(--color-accent);
@@ -407,10 +401,6 @@ body {
 
 .timeline--xbox {
     max-height: 64vh;
-}
-
-.timeline__text--small {
-    font-size: 20px;
 }
 
 .timeline__axis {
@@ -436,10 +426,17 @@ body {
     stroke-width: 3;
 }
 
-.timeline__callout {
-    fill: #ffffff;
-    stroke: var(--color-accent);
-    stroke-width: 2;
+.slide .timeline-note {
+    max-width: none;
+    margin: 1.5rem auto 0;
+    text-align: center;
+    font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+    color: var(--color-text-muted);
+}
+
+.timeline-note strong {
+    color: var(--color-accent);
+    font-weight: 600;
 }
 
 @media (max-width: 800px) {
