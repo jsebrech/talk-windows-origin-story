@@ -171,7 +171,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 13 — Windows 95: the phenomenon
 
-- **On slide:** Photo slide — the typical Windows 95 desktop (`images/windows-95-desktop.png`) centered on white. Caption centered directly below the image: **“Windows 95 — 1995”**. No other text.
+- **On slide:** Photo slide — the Windows 95 desktop with Control Panel, Dial-Up Networking and the Start menu open (`images/windows-95-guidebook.png`) centered on white. Caption centered directly below the image: **“Windows 95 — 1995”**. No other text.
 - **Goal:** The consumer triumph is still DOS-based, with compatibility and stability limitations—while NT is brewing as the clean-slate alternative.
 - **Facts:**
   - **Windows 95** reached retail on **August 24, 1995** and sold **over one million copies within four days** (en-wiki says "shipped"). ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://www.computerhope.com/history/windows.htm), [Nostalgia Nerd: Windows 95's big deal](https://www.nostalgianerd.com/windows-95-big-deal/), [TechSpot: Windows 95 at 30](https://www.techspot.com/news/109200-windows-95-30-how-one-os-changed-pc.html))
@@ -179,7 +179,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - Compatibility came with limits: **16-bit processes remained cooperatively multitasked**, much interface code remained 16-bit, and shared memory plus DOS compatibility could still let a crash affect other programs or the system. ([source](https://en.wikipedia.org/wiki/Windows_95))
   - The startup sound was composed by **Brian Eno**; the launch campaign used the Rolling Stones' **"Start Me Up"**. ([source](https://fr.wikipedia.org/wiki/Windows_95), [source](https://en.wikipedia.org/wiki/Windows_95))
   - Official minimum: **386DX** with **4 MB RAM** and 50 MB disk; Microsoft recommended a **486 with 8 MB** for acceptable performance. ⚠️ Fact-check: dropped the draft's "as slow as 12–16 MHz" clock range — not supported by the source. ([source](https://en.wikipedia.org/wiki/Windows_95))
-- **Photo:** [Typical Windows 95 desktop shortly after installation](https://en.wikipedia.org/wiki/File:Windows_95_Desktop_screenshot.png) — verified: teal desktop with icons, Start button, taskbar and system tray. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing. Local file: `images/windows-95-desktop.png`.
+- **Photo:** [Windows 95 desktop with applications](https://guidebookgallery.org/pics/gui/desktop/full/win95.png), from [GUIdebook’s Windows 95 screenshot gallery](https://guidebookgallery.org/screenshots/win95/#full) — verified 640×480 screenshot with Control Panel, Dial-Up Networking, an open Start menu and taskbar; the source image includes a vertical “Windows95” watermark. Local file: `images/windows-95-guidebook.png`. GUIdebook states **© 2002–2006 Marcin Wichary, unless stated otherwise**; no explicit reuse license was found. ⚠️ license remains unconfirmed; Windows 95 © Microsoft.
 - **Notes:** The contrast is the point: **Windows 95 was still DOS-based, with the limitations that followed, but meanwhile NT was brewing.** Rewind to **1988** for chapter 5: Cutler's NT team was building the clean-slate replacement in parallel.
 
 ---
@@ -288,7 +288,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 ## Open questions for review
 
 1. Slide count: 21 slides is ~30–40 min of talking. Trim candidates: slide 18 (editions); the GUI detour (slides 7–9) could compress to two slides.
-2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 and Windows 95 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the Windows 95 screenshot (GUIdebook; © Marcin Wichary unless stated otherwise; no explicit reuse license found), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 screenshot requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
 3. Cutler photo (slide 14): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
 5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3 and 5 have no caption. Add more or strip all if you prefer.
