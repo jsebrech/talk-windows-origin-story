@@ -147,7 +147,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 11 — The partnership: OS/2
 
-- **On slide:** Photo slide — the OS/2 1.1 Presentation Manager screenshot centered on white. Caption centered directly below the image: **“OS/2 1.1 Presentation Manager — 1988”**. No other text.
+- **On slide:** Photo slide — the OS/2 1.1 Presentation Manager screenshot centered on white. Caption centered directly below the image: **“OS/2 — 1988”**. No other text.
 - **Goal:** Set up the fork: IBM and Microsoft chose OS/2 as their joint post-DOS future, while Microsoft kept Windows alive as its own separate bet.
 - **Facts:**
   - In **August 1985** IBM and Microsoft signed a Joint Development Agreement for **OS/2**, code-named **CP/DOS**, as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://www.britannica.com/technology/IBM-OS-2))
@@ -166,7 +166,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - That success was the **"final blow"** to the partnership: in **1990** Microsoft focused on **Windows 3.0 and NT** while IBM continued OS/2; Microsoft recast its unreleased **OS/2 3.0**, internally known as **"NT OS/2"**, as **Windows NT**. ([OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-2-and-1-3/), [source](https://en.wikipedia.org/wiki/Microsoft_Windows_version_history))
   - Windows 3.1 followed on **April 6, 1992**, dropping real-mode support; IBM's **OS/2 2.0** shipped the same spring with its **Workplace Shell**, making the split visible in rival releases. ([source](https://en.wikipedia.org/wiki/Windows_9x), [OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-2-0/))
   - Each mode mapped to a CPU class: real mode on 8088, standard mode on the **80286** (IBM PC/AT, **6 MHz**, 1984), and full **386 enhanced mode with virtual memory** only on the 32-bit **80386** — first shipped in Compaq's **Deskpro 386 @ 16 MHz** (1986). ([source](https://en.wikipedia.org/wiki/Windows_3.0), [source](https://pl.wikipedia.org/wiki/IBM_PC/AT), [source](https://en.wikipedia.org/wiki/Compaq_Deskpro_386))
-- **Photo:** [Windows 3.1 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_3.1_screenshots)
+- **Photo:** [Windows 3.0 workspace — Program Manager with File Manager, Clock and Reversi](https://en.wikipedia.org/wiki/File:Windows_3.0_workspace.png) — verified 640×480 screenshot of the Windows 3.0 workspace. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing.
 - **Notes:** Tell the divorce here: customers validate **Windows**, not OS/2. Microsoft didn't just keep Windows—it kept the secret project that was supposed to be OS/2's future.
 
 ### Slide 13 — Windows 95: the phenomenon
@@ -179,7 +179,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - Compatibility came with limits: **16-bit processes remained cooperatively multitasked**, much interface code remained 16-bit, and shared memory plus DOS compatibility could still let a crash affect other programs or the system. ([source](https://en.wikipedia.org/wiki/Windows_95))
   - The startup sound was composed by **Brian Eno**; the launch campaign used the Rolling Stones' **"Start Me Up"**. ([source](https://fr.wikipedia.org/wiki/Windows_95), [source](https://en.wikipedia.org/wiki/Windows_95))
   - Official minimum: **386DX** with **4 MB RAM** and 50 MB disk; Microsoft recommended a **486 with 8 MB** for acceptable performance. ⚠️ Fact-check: dropped the draft's "as slow as 12–16 MHz" clock range — not supported by the source. ([source](https://en.wikipedia.org/wiki/Windows_95))
-- **Photo:** [Windows 95 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_95_screenshots)
+- **Photo:** [Typical Windows 95 desktop shortly after installation](https://en.wikipedia.org/wiki/File:Windows_95_Desktop_screenshot.png) — verified: teal desktop with icons, Start button, taskbar and system tray. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing.
 - **Notes:** The contrast is the point: **Windows 95 was still DOS-based, with the limitations that followed, but meanwhile NT was brewing.** Rewind to **1988** for chapter 5: Cutler's NT team was building the clean-slate replacement in parallel.
 
 ---
@@ -288,7 +288,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 ## Open questions for review
 
 1. Slide count: 21 slides is ~30–40 min of talking. Trim candidates: slide 18 (editions); the GUI detour (slides 7–9) could compress to two slides.
-2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), Windows screenshots and *Bliss* need a per-image license check before publishing.
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 and Windows 95 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
 3. Cutler photo (slide 14): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
 5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3 and 5 have no caption. Add more or strip all if you prefer.
