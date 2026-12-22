@@ -176,18 +176,17 @@ body {
 }
 
 .slide__image {
-    max-width: 80%;
+    max-width: 85%;
     max-height: 68vh;
     object-fit: contain;
 }
 
 .slide__image--wide {
-    max-width: 90%;
+    max-width: 92%;
 }
 
 .slide__image--nt {
-    width: 100%;
-    max-width: min(90%, 1000px);
+    max-width: min(85%, 680px);
     height: auto;
 }
 
