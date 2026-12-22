@@ -17,5 +17,5 @@ For the Windows 3.0 screenshot: **Used with permission from Microsoft.** The ima
 
 ## Chapter 6 image credits
 
-- **Xbox One:** [Xbox-One-Console-FL.jpg](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg), photographed by **Evan-Amos** and released into the **public domain**. Saved at 1280×879 as `images/xbox-one-console.jpg`. The file is dated 21 September 2015; the slide caption refers to the console’s 2013 release.
-- **Windows family and Azure timelines:** original inline SVG and responsive HTML created for this deck; no external images.
+- **Xbox One:** [Xbox-One-Console-FL.jpg](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg), photographed by **Evan-Amos** and released into the **public domain**. Saved at 1280×879 as `images/xbox-one-console.jpg`. The file is dated 21 September 2015. No longer displayed on the slide after the Xbox branch-diagram redesign; retained in `images/` for provenance.
+- **Windows family, Azure and Xbox timelines:** original inline SVG and responsive HTML created for this deck; no external images.
