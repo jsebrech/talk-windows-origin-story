@@ -136,29 +136,29 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 10 — Windows 1.0: a shell, not an OS
 
-- **On slide:** Photo slide — the Windows 1.0 screenshot centered on white (max 90% width). Caption centered directly below the image: **“Windows 1.0 — 1985”**. No other text.
+- **On slide:** Photo slide — the Windows 1.0 screenshot (`images/windows-1.0.png`) centered on white (max 90% width). Caption centered directly below the image: **“Windows 1.0 — 1985”**. No other text.
 - **Goal:** Microsoft's own GUI answer to the Mac arrives as a shell *on top of* DOS—not a new OS—and initially gains little traction.
 - **Facts:**
   - **Windows 1.0** shipped on **November 20, 1985** for **$99** (≈ **€290** today). It was not a complete operating system but an **"operating environment"** extending MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_1.0), [source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://www.computerhope.com/history/windows.htm))
   - It was initially named **"Interface Manager"**; marketing head **Rowland Hanson** argued "Windows" would sell better. ([source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://en.wikipedia.org/wiki/Rowland_Hanson), [source](https://en.wikipedia.org/wiki/Windows_1.0))
   - It achieved little popularity. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - Minimum hardware: an **8088 @ 4.77 MHz** PC with just **256 KB RAM** and MS-DOS 2.0 — a graphical shell on hardware built for text. ([source](https://es.wikipedia.org/wiki/Windows_1.0), [source](https://sv.wikipedia.org/wiki/IBM_PC))
-- **Photo:** [Windows 1.0 screenshot — MS-DOS Executive with tiled windows](https://upload.wikimedia.org/wikipedia/vi/4/4e/Windows1.0.png) (verified: Clock, Reversi, Write). File page: [vi.wikipedia](https://vi.wikipedia.org/wiki/Tập_tin:Windows1.0.png). ⚠️ check license (local wiki upload).
+- **Photo:** [Windows 1.0 screenshot — MS-DOS Executive with tiled windows](https://upload.wikimedia.org/wikipedia/vi/4/4e/Windows1.0.png) (verified: Clock, Reversi, Write). File page: [vi.wikipedia](https://vi.wikipedia.org/wiki/Tập_tin:Windows1.0.png). ⚠️ check license (local wiki upload). Local file: `images/windows-1.0.png`.
 
 ### Slide 11 — The partnership: OS/2
 
-- **On slide:** Photo slide — the full OS/2 1.1 Presentation Manager desktop with overlapping windows centered on white. Caption centered directly below the image: **“OS/2 — 1988”**. No other text.
+- **On slide:** Photo slide — the OS/2 1.1 Presentation Manager File System desktop with overlapping windows (`images/os2-1.1-filesystem.png`) centered on white. Caption centered directly below the image: **“OS/2 — 1988”**. No other text.
 - **Goal:** Set up the fork: IBM and Microsoft chose OS/2 as their joint post-DOS future, while Microsoft kept Windows alive as its own separate bet.
 - **Facts:**
   - In **August 1985** IBM and Microsoft signed a Joint Development Agreement for **OS/2**, code-named **CP/DOS**, as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://www.britannica.com/technology/IBM-OS-2))
   - IBM announced **OS/2** alongside its **PS/2** line in **April 1987**; OS/2 1.0 shipped in **December 1987** without a graphical interface, which arrived with Presentation Manager in **OS/2 1.1 in October 1988**. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-1/))
   - Microsoft nevertheless kept developing Windows. Mark Shavlik, who worked on Microsoft's OS/2 team from **1986 to 1990**, recalled that his team saw OS/2 as **"clearly the way forward"** and did not take Windows seriously—even while Gates kept Windows alive as a second bet. ([Mark Shavlik's recollection, OS/2 Museum](https://www.os2museum.com/wp/os2-history/))
-- **Photo:** [OS/2 1.1 Presentation Manager desktop with overlapping File System and Start Programs windows](https://www.filfre.net/wp-content/uploads/2018/06/os_2.png) — verified full 640×480 desktop with multiple windows, DOS and Print Manager icons at lower left and Task Manager icon at lower right; no watermark. Source and context: [The Digital Antiquarian, “A Quick Tour of the OS/2 1.1 Presentation Manager”](https://www.filfre.net/2018/07/doing-windows-part-4-the-rapprochement/). ⚠️ OS © IBM/Microsoft; no explicit image license stated (permitted per convention).
+- **Photo:** [OS/2 1.1 File System desktop](https://wiki.os2world.com/index.php?title=File:Os211filesystem.png) — verified full 640×480 screen with overlapping File System windows, DOS icon at lower left and Task Manager icon at lower right; no watermark. Uploaded by Martini; OS2World content is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) unless otherwise noted. Local file: `images/os2-1.1-filesystem.png`. OS/2 © IBM/Microsoft.
 - **Notes:** Key setup: **OS/2 was the anointed future; Windows was the hedge.** The joint agreement came three months before Windows 1.0 shipped, and Microsoft kept both tracks alive.
 
 ### Slide 12 — Windows 3.0: the breakthrough
 
-- **On slide:** Photo slide — a Windows 3.0 screenshot (Program Manager) centered on white. Caption centered directly below the image: **“Windows 3.0 — 1990”**. No other text.
+- **On slide:** Photo slide — the Windows 3.0 workspace with Program Manager (`images/windows-3.0-workspace.png`) centered on white. Caption centered directly below the image: **“Windows 3.0 — 1990”**. No other text.
 - **Goal:** The turning point: Windows 3.0 wins on existing PCs and DOS programs, so Microsoft backs its own platform, splits with IBM and turns NT OS/2 into Windows NT.
 - **Facts:**
   - **Windows 3.0** was released on **May 22, 1990** and sold **millions of copies in its first year**, adding **virtual memory** and better multitasking of old DOS software. ([source](https://www.computerhope.com/history/windows.htm), [source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://en.wikipedia.org/wiki/Windows_9x))
@@ -166,12 +166,12 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - That success was the **"final blow"** to the partnership: in **1990** Microsoft focused on **Windows 3.0 and NT** while IBM continued OS/2; Microsoft recast its unreleased **OS/2 3.0**, internally known as **"NT OS/2"**, as **Windows NT**. ([OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-2-and-1-3/), [source](https://en.wikipedia.org/wiki/Microsoft_Windows_version_history))
   - Windows 3.1 followed on **April 6, 1992**, dropping real-mode support; IBM's **OS/2 2.0** shipped the same spring with its **Workplace Shell**, making the split visible in rival releases. ([source](https://en.wikipedia.org/wiki/Windows_9x), [OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-2-0/))
   - Each mode mapped to a CPU class: real mode on 8088, standard mode on the **80286** (IBM PC/AT, **6 MHz**, 1984), and full **386 enhanced mode with virtual memory** only on the 32-bit **80386** — first shipped in Compaq's **Deskpro 386 @ 16 MHz** (1986). ([source](https://en.wikipedia.org/wiki/Windows_3.0), [source](https://pl.wikipedia.org/wiki/IBM_PC/AT), [source](https://en.wikipedia.org/wiki/Compaq_Deskpro_386))
-- **Photo:** [Windows 3.0 workspace — Program Manager with File Manager, Clock and Reversi](https://en.wikipedia.org/wiki/File:Windows_3.0_workspace.png) — verified 640×480 screenshot of the Windows 3.0 workspace. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing.
+- **Photo:** [Windows 3.0 workspace — Program Manager with File Manager, Clock and Reversi](https://en.wikipedia.org/wiki/File:Windows_3.0_workspace.png) — verified 640×480 screenshot of the Windows 3.0 workspace. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing. Local file: `images/windows-3.0-workspace.png`.
 - **Notes:** Tell the divorce here: customers validate **Windows**, not OS/2. Microsoft didn't just keep Windows—it kept the secret project that was supposed to be OS/2's future.
 
 ### Slide 13 — Windows 95: the phenomenon
 
-- **On slide:** Photo slide — a Windows 95 desktop screenshot centered on white. Caption centered directly below the image: **“Windows 95 — 1995”**. No other text.
+- **On slide:** Photo slide — the typical Windows 95 desktop (`images/windows-95-desktop.png`) centered on white. Caption centered directly below the image: **“Windows 95 — 1995”**. No other text.
 - **Goal:** The consumer triumph is still DOS-based, with compatibility and stability limitations—while NT is brewing as the clean-slate alternative.
 - **Facts:**
   - **Windows 95** reached retail on **August 24, 1995** and sold **over one million copies within four days** (en-wiki says "shipped"). ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://www.computerhope.com/history/windows.htm), [Nostalgia Nerd: Windows 95's big deal](https://www.nostalgianerd.com/windows-95-big-deal/), [TechSpot: Windows 95 at 30](https://www.techspot.com/news/109200-windows-95-30-how-one-os-changed-pc.html))
@@ -179,7 +179,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - Compatibility came with limits: **16-bit processes remained cooperatively multitasked**, much interface code remained 16-bit, and shared memory plus DOS compatibility could still let a crash affect other programs or the system. ([source](https://en.wikipedia.org/wiki/Windows_95))
   - The startup sound was composed by **Brian Eno**; the launch campaign used the Rolling Stones' **"Start Me Up"**. ([source](https://fr.wikipedia.org/wiki/Windows_95), [source](https://en.wikipedia.org/wiki/Windows_95))
   - Official minimum: **386DX** with **4 MB RAM** and 50 MB disk; Microsoft recommended a **486 with 8 MB** for acceptable performance. ⚠️ Fact-check: dropped the draft's "as slow as 12–16 MHz" clock range — not supported by the source. ([source](https://en.wikipedia.org/wiki/Windows_95))
-- **Photo:** [Typical Windows 95 desktop shortly after installation](https://en.wikipedia.org/wiki/File:Windows_95_Desktop_screenshot.png) — verified: teal desktop with icons, Start button, taskbar and system tray. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing.
+- **Photo:** [Typical Windows 95 desktop shortly after installation](https://en.wikipedia.org/wiki/File:Windows_95_Desktop_screenshot.png) — verified: teal desktop with icons, Start button, taskbar and system tray. Microsoft product screenshot used with permission; non-free/no derivatives. The file page requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."** ⚠️ include that attribution when publishing. Local file: `images/windows-95-desktop.png`.
 - **Notes:** The contrast is the point: **Windows 95 was still DOS-based, with the limitations that followed, but meanwhile NT was brewing.** Rewind to **1988** for chapter 5: Cutler's NT team was building the clean-slate replacement in parallel.
 
 ---
@@ -288,7 +288,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 ## Open questions for review
 
 1. Slide count: 21 slides is ~30–40 min of talking. Trim candidates: slide 18 (editions); the GUI detour (slides 7–9) could compress to two slides.
-2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the OS/2 1.1 desktop screenshot (Digital Antiquarian), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 and Windows 95 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 and Windows 95 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
 3. Cutler photo (slide 14): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
 5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3 and 5 have no caption. Add more or strip all if you prefer.
@@ -311,3 +311,5 @@ Every claim was re-checked against the linked sources; external (non-Wikipedia) 
 Unresolved / wiki-only sourcing: slide 6 (Compaq sales figures) and the *Bliss* "most-viewed photograph" claim (slide 17) rest on Wikipedia only — no suitable external source found. The computerhope and Britannica links return 403 to automated requests but work in a browser.
 
 **Built slides 1–9:** the fact-check corrections themselves did not change visible on-slide content; slide 8's later Alto replacement is an explicit editorial change.
+
+**Built slides 10–13:** chapter 4 is implemented in `index.html` with local images. The OS/2 slide uses the reviewer-specified OS2World File System desktop; Microsoft attribution and the OS2World CC BY-SA credit are recorded in `README.md`.

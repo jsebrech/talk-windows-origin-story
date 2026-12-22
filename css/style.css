@@ -181,6 +181,10 @@ body {
     object-fit: contain;
 }
 
+.slide__image--wide {
+    max-width: 90%;
+}
+
 .slide__caption {
     margin-top: 1.25rem;
     font-size: 0.95rem;
