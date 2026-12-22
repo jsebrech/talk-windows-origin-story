@@ -147,13 +147,13 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 11 — The partnership: OS/2
 
-- **On slide:** Photo slide — the OS/2 1.1 Presentation Manager screenshot centered on white. Caption centered directly below the image: **“OS/2 — 1988”**. No other text.
+- **On slide:** Photo slide — the full OS/2 1.1 Presentation Manager desktop with overlapping windows centered on white. Caption centered directly below the image: **“OS/2 — 1988”**. No other text.
 - **Goal:** Set up the fork: IBM and Microsoft chose OS/2 as their joint post-DOS future, while Microsoft kept Windows alive as its own separate bet.
 - **Facts:**
   - In **August 1985** IBM and Microsoft signed a Joint Development Agreement for **OS/2**, code-named **CP/DOS**, as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://www.britannica.com/technology/IBM-OS-2))
   - IBM announced **OS/2** alongside its **PS/2** line in **April 1987**; OS/2 1.0 shipped in **December 1987** without a graphical interface, which arrived with Presentation Manager in **OS/2 1.1 in October 1988**. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-1/))
   - Microsoft nevertheless kept developing Windows. Mark Shavlik, who worked on Microsoft's OS/2 team from **1986 to 1990**, recalled that his team saw OS/2 as **"clearly the way forward"** and did not take Windows seriously—even while Gates kept Windows alive as a second bet. ([Mark Shavlik's recollection, OS/2 Museum](https://www.os2museum.com/wp/os2-history/))
-- **Photo:** [OS/2 1.1 Presentation Manager desktop with programs](https://commons.wikimedia.org/wiki/File:OS2-1.1-Desktop.png) — the Commons file page explicitly describes an OS/2 1.1 window with programs and marks the image **public domain** as simple geometry.
+- **Photo:** [OS/2 1.1 Presentation Manager desktop with overlapping File System and Start Programs windows](https://www.filfre.net/wp-content/uploads/2018/06/os_2.png) — verified full 640×480 desktop with multiple windows, DOS and Print Manager icons at lower left and Task Manager icon at lower right; no watermark. Source and context: [The Digital Antiquarian, “A Quick Tour of the OS/2 1.1 Presentation Manager”](https://www.filfre.net/2018/07/doing-windows-part-4-the-rapprochement/). ⚠️ OS © IBM/Microsoft; no explicit image license stated (permitted per convention).
 - **Notes:** Key setup: **OS/2 was the anointed future; Windows was the hedge.** The joint agreement came three months before Windows 1.0 shipped, and Microsoft kept both tracks alive.
 
 ### Slide 12 — Windows 3.0: the breakthrough
@@ -288,7 +288,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 ## Open questions for review
 
 1. Slide count: 21 slides is ~30–40 min of talking. Trim candidates: slide 18 (editions); the GUI detour (slides 7–9) could compress to two slides.
-2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 and Windows 95 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the OS/2 1.1 desktop screenshot (Digital Antiquarian), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 and Windows 95 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
 3. Cutler photo (slide 14): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
 5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3 and 5 have no caption. Add more or strip all if you prefer.
