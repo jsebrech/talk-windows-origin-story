@@ -186,7 +186,9 @@ body {
 }
 
 .slide__image--nt {
-    max-width: min(90%, 800px);
+    width: 100%;
+    max-width: min(90%, 1000px);
+    height: auto;
 }
 
 .slide__caption {
