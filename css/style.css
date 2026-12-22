@@ -413,6 +413,35 @@ body {
     font-size: 20px;
 }
 
+.timeline__axis {
+    stroke: #c8c8c8;
+    stroke-width: 2;
+    fill: none;
+}
+
+.timeline__grid {
+    stroke: #e6e6e6;
+    stroke-width: 1;
+}
+
+.timeline__tick-label,
+.timeline__node-year {
+    fill: var(--color-text-muted);
+    font-size: 20px;
+}
+
+.timeline__branch {
+    fill: none;
+    stroke: var(--color-accent);
+    stroke-width: 3;
+}
+
+.timeline__callout {
+    fill: #ffffff;
+    stroke: var(--color-accent);
+    stroke-width: 2;
+}
+
 @media (max-width: 800px) {
     .timeline--desktop {
         display: none;
