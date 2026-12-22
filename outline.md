@@ -195,7 +195,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **Facts:**
   - **Dave Cutler**, architect of DEC's **RSX-11M** and **VMS**, left Digital Equipment Corporation for Microsoft in **October 1988** and led the development of Windows NT. ([source](https://en.wikipedia.org/wiki/Dave_Cutler))
   - DEC had just cancelled **PRISM** and Cutler's next-generation OS **MICA** in **1988** — MICA was the operating system for DEC's PRISM architecture and a migration path for VAX/VMS customers, not simply "the intended successor to VMS". ([source](https://en.wikipedia.org/wiki/DEC_MICA), [source](https://www.basicinputoutput.com/2014/10/the-inside-story-of-windows-nt.html))
-- **Photo:** **[George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://upload.wikimedia.org/wikipedia/commons/c/c3/George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg)** (2008) — [Commons file page](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), **public domain**. Alternates: [Cutler at a Windows Azure event](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG) (also used on slide 19), the machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg).
+- **Photo:** **[George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://upload.wikimedia.org/wikipedia/commons/c/c3/George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg)** (2008) — [Commons file page](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), **public domain**. Alternates: [Cutler at a Windows Azure event](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG), the machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg).
 - **Notes:** Character anecdotes from G. Pascal Zachary's [*Showstopper!*](https://archive.org/details/showstopperbreak00zach)—pick two or three if time is tight:
   - **The outsider:** Cutler listed **"Supreme Commander"** on his business card, called Microsoft **"Microslop"** and thought Gates overrated: the DEC legend did not arrive overawed by his new employer. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
   - **The pounding match:** During one heated NT meeting, Cutler pounded the table. Steve Ballmer smacked a door and yelled, **"Don't pound... I can pound, too, and just as loud."** The clash captures both Cutler's combative intensity and his collision with Microsoft culture. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
@@ -204,17 +204,19 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - **Unix as Moriarty:** A colleague who had worked with Cutler for nearly two decades called Unix his **"lifelong foe"** and **"Moriarty"**; Cutler regarded it as a **"junk operating system designed by a committee of Ph.D.s."** NT's portability and reliability were therefore a personal crusade, not just market requirements. ([Coding Horror's *Showstopper!* excerpts](https://blog.codinghorror.com/showstopper/))
   - **Already looking past NT:** Cutler said, **"My motivation is I like to do this stuff... I like to get [my code] done and see it work,"** and predicted that ten years later people would be designing another system while bemoaning compatibility with NT—the restless craftsman was already thinking about what would replace his own achievement. ([Coding Horror's *Showstopper!* excerpts](https://blog.codinghorror.com/showstopper/))
 
-### Slide 15 — The secret project
+### Slide 15 — The secret project: why NT became the foundation
 
-- **On slide:** The Windows NT logo SVG centered on white. Caption centered directly below the image: **“Project NT — 1988–1993”**. No other text.
-- **Goal:** The skunkworks itself: a clean-sheet 32-bit kernel, built in parallel with the OS/2 work.
+- **On slide:** White background; heading **“Why NT became the foundation”** above five centered bullets: **“Portable across CPU architectures”**, **“Reliable through kernel and memory isolation”**, **“Compatible with multiple OS personalities”**, **“Preemptive multitasking”**, and **“Scalable to multiprocessor systems”**. No image or other text.
+- **Goal:** Tell the skunkworks story, then distill why NT’s clean-sheet design became the baseline for everything that followed.
 - **Facts:**
   - Microsoft **decided in October 1988** to create a portable OS; development started in **1989** (November, according to en-wiki), with many engineers arriving from DEC alongside Cutler. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - It was designed to be **portable across CPU architectures** via a **Hardware Abstraction Layer (HAL)** — x86, MIPS, DEC Alpha. ([source](https://en.wikipedia.org/wiki/Windows_NT))
   - The **x86 port happened as a skunkworks within the skunkworks**: engineers did it on **weekends and evenings** because Cutler had "less than zero interest" in x86. ([source](https://neilrieck.net/docs/Windows-NT_is_VMS_re-implemented.html))
   - The project was first called **"NT OS"** / **"NT OS/2"** — a trace survives in today's kernel filename **ntoskrnl.exe**. ([source](https://it.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_NT))
   - The target chips set the agenda: initial development targeted the **Intel i860 XR @ 25/33/40 MHz** (codenamed **N10** — original NT developers Mark Lucovsky and Dave Plummer say **'NT' comes from 'N-ten'**; Microsoft's own 1991 video said "New Technology"), switched to the **MIPS R3000 @ 20/25/33 MHz** in **late 1989**, then to the **Intel i386** in **1990**. NT 3.1 also shipped on the 64-bit **DEC Alpha 21064 @ 150 MHz (1992) / 200 MHz (1993)**. ([source](https://en.wikipedia.org/wiki/Windows_NT), [source](https://en.wikipedia.org/wiki/Intel_i860), [source](https://en.wikipedia.org/wiki/R3000), [source](https://en.wikipedia.org/wiki/Alpha_21064))
-- **Photo:** [Windows NT logo](https://commons.wikimedia.org/wiki/File:Windows_NT_logo.svg)
+  - Cutler’s three main goals were **portability**, **reliability** and **“personality”** — running applications written for different operating systems. Reliability meant isolating applications from the kernel and from one another’s memory, with user accounts and permissions; personality covered Windows, MS-DOS and OS/2 applications. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1#Operating_system_goals))
+  - The implementation added **full preemptive multitasking**, **multiprocessor support**, **per-object access control**, **NTFS** and **Unicode** — the technical base that let NT outlive its original hardware and product line. ([source](https://en.wikipedia.org/wiki/Windows_NT), [source](https://en.wikipedia.org/wiki/Windows_NT_3.1), [Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
+- **Photo:** None — reviewer requested a text-only slide; the NT logo is removed.
 
 ### Slide 16 — Windows NT 3.1 ships
 
@@ -236,43 +238,49 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 17 — Windows XP: one kernel to rule them all
 
-- **On slide:** Photo slide — *Bliss* (or the licensed Sonoma-hill alternative) centered on white. Caption centered directly below the image: **“Windows XP — 2001”**. No other text.
+- **On slide:** Photo slide — GUIdebook’s clean **Windows XP Professional** desktop with *Bliss* wallpaper, Recycle Bin, Start button and taskbar centered on white. Caption centered directly below the image: **“Windows XP — 2001”**. No other text.
 - **Goal:** The two lines finally merge; the NT kernel goes consumer.
 - **Facts:**
   - **Windows XP** shipped on **October 25, 2001**, the **first consumer Windows not based on the Windows 95 kernel or MS-DOS**. ([source](https://en.wikipedia.org/wiki/Windows_XP))
   - It was the result of project **"Whistler"**, which unified the consumer and business Windows lines on the **NT kernel**. ([source](https://en.wikipedia.org/wiki/Windows_XP))
   - By 2001 the minimum was a **233 MHz** CPU with **64 MB RAM** (recommended **300 MHz**, 128 MB) — over 100× the Altair's clock speed (233 ÷ 2 ≈ 116×). ([source](https://en.wikipedia.org/wiki/Windows_XP), [source](https://nl.wikipedia.org/wiki/Windows_XP))
-  - Its default wallpaper, **Bliss**, was photographed by **Charles O'Rear** in **January 1996** near the Napa–Sonoma county line; Microsoft bought full rights in 2000, and it has been called possibly **the most-viewed photograph in history**. ([source](https://en.wikipedia.org/wiki/Bliss_(photograph)))
-- **Photo:** *Bliss* itself is copyrighted (Microsoft/Corbis) — either license it or use a freely licensed photo of the Sonoma hill today; background and options in the [Bliss article](https://en.wikipedia.org/wiki/Bliss_(photograph)).
+  - Its default wallpaper, **Bliss**, was photographed by **Charles O'Rear** in **January 1996** near the Napa–Sonoma county line; Microsoft bought full rights in 2000. ([source](https://en.wikipedia.org/wiki/Bliss_(photograph)))
+- **Photo:** [Empty desktop in Windows XP Pro](https://guidebookgallery.org/pics/gui/desktop/empty/winxppro.png), from [GUIdebook’s Windows XP Pro gallery](https://guidebookgallery.org/screenshots/winxppro/) — verified 800×600 full desktop with *Bliss*, Recycle Bin, Start button and taskbar; no open windows, watermark or border. GUIdebook states **© 2002–2006 Marcin Wichary, unless stated otherwise**; no explicit reuse license was found. ⚠️ license remains unconfirmed; Windows XP and *Bliss* © Microsoft.
 
-### Slide 18 — One kernel, many editions: Home & Pro
+### Slide 18 — Windows NT’s family tree: desktop & server
 
-- **On slide:** Photo slide — a Windows 11 desktop screenshot centered on white. Caption centered directly below the image: **“Windows 10 / 11 — 2015 / 2021”**. No other text.
-- **Goal:** Same foundation, different packaging.
+- **On slide:** White background; an SVG family-tree diagram with **“Windows NT 3.1 — 1993”** at the root and two branches. **Desktop:** **“NT Workstation → NT 4.0 → 2000 Professional → XP → Vista → 7 → 8 / 8.1 → 10 → 11”**. **Server:** **“NT Advanced Server → NT 4.0 Server → 2000 Server → Server 2003 → 2008 / R2 → 2012 / R2 → 2016 / 2019 / 2022 → 2025”**. No photograph or other text; Azure and Xbox are covered separately and are not in the diagram.
+- **Goal:** Show how NT’s legacy lives on in its desktop and server descendants—not just in Home and Pro editions.
 - **Facts:**
-  - **Windows 10** (July 2015) was delivered "as a service" with continuous feature updates; **Windows 11** (October 2021) centered the taskbar and raised the hardware floor to **1 GHz dual-core 64-bit**, 4 GB RAM, **TPM 2.0 and Secure Boot** — software now gating on hardware security features, not just speed. ([source](https://en.wikipedia.org/wiki/Windows_10), [source](https://en.wikipedia.org/wiki/Windows_11), [source](https://sv.wikipedia.org/wiki/Windows_11), [Microsoft: Windows 11 specifications](https://www.microsoft.com/en-us/windows/windows-11-specifications))
-  - **Home vs Pro**: Pro adds business and power-user features such as **BitLocker** encryption, domain join, Remote Desktop hosting and **Hyper-V** virtualization — all on the same NT kernel as Home. ([source](https://en.wikipedia.org/wiki/Windows_11), [source](https://en.wikipedia.org/wiki/BitLocker), [PCWorld: Windows 11 Home vs Pro](https://www.pcworld.com/article/2533392/windows-11-home-vs-pro-which-one-compared.html))
-  - Every version since XP — 10 and 11 included — runs on the **Windows NT kernel**. ([source](https://en.wikipedia.org/wiki/Windows_kernel))
-- **Photo:** [Windows 11 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_11_screenshots)
+  - **Windows NT 3.1** shipped in **Workstation** and **Advanced Server** editions on **July 27, 1993**, establishing the desktop and server branches from the start. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_Server))
+  - The desktop line continued through **NT 4.0** (1996) and **Windows 2000 Professional** (2000); **XP** (2001) unified the consumer and business lines, followed by **Vista, 7, 8 / 8.1, 10 and 11**, all NT descendants. ([source](https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions), [source](https://en.wikipedia.org/wiki/Windows_XP), [source](https://en.wikipedia.org/wiki/Windows_kernel))
+  - **Windows 2000 Server** introduced **Active Directory**; **Windows Server 2003**, based on XP, was the first release under the **Windows Server** brand. ([source](https://en.wikipedia.org/wiki/Windows_Server))
+  - The server releases kept pace with their desktop siblings: **2008** with Vista, **2008 R2** with 7, **2012 / R2** with 8 / 8.1, **2016 / 2019 / 2022** with Windows 10, and **Server 2025** with Windows 11 24H2. ([source](https://en.wikipedia.org/wiki/Windows_Server))
+- **Photo:** None — the slide is an SVG family-tree diagram, not a photo slide.
 
-### Slide 19 — Windows in the cloud: Azure
+### Slide 19 — Project Red Dog: how Azure began
 
-- **On slide:** Photo slide — Dave Cutler at the Windows Azure event centered on white. Caption centered directly below the image: **“Azure — 2008”**. No other text.
-- **Goal:** The NT kernel leaves the desk and runs the data center.
+- **On slide:** White background; an SVG timeline titled **“Project Red Dog → Windows Azure”** with three milestones: **“2006 — Cutler and Srivastava begin Red Dog”**, **“2008 — Azure preview at PDC · Cutler age 66”**, and **“2010 — General availability · Cutler age 67”**. Below it: **“Cutler built the cloud operating system’s hypervisor.”** No photograph or other text.
+- **Goal:** Explain how a 2006 internal cloud project became Azure, and why Cutler’s kernel work mattered.
 - **Facts:**
-  - Microsoft announced the **Azure Services Platform at PDC 2008**; **Dave Cutler** was a lead developer on it. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [Microsoft press release, October 27, 2008](https://news.microsoft.com/source/2008/10/27/microsoft-unveils-windows-azure-at-professional-developers-conference/))
-  - **Windows Server** is the foundation of Azure's Windows offerings — e.g. **Windows Server 2022 Datacenter: Azure Edition** (official name; the draft said "Azure Datacenter") is a VM-only edition built for Azure, with features like SMB over QUIC and hotpatching. ([source](https://en.wikipedia.org/wiki/Windows_Server_2022), [Microsoft Learn: What is Azure Edition](https://learn.microsoft.com/en-us/windows-server/get-started/azure-edition), [Microsoft Learn: What's New in Windows Server 2022](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-2022))
-- **Photo:** Dave Cutler at a Windows Azure event: [DavidCutler WindowsAzure.JPG](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG)
+  - In **2006**, after Ray Ozzie and **Amitabh Srivastava** discussed the shift to software plus services, Srivastava recruited **Dave Cutler**. Their internal **Project Red Dog** became Azure; Cutler’s specific role was to **develop the hypervisor for the cloud operating system**. ([Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
+  - At **PDC on October 27, 2008**, Ozzie announced **Windows Azure**, the cloud-based service foundation under the **Azure Services Platform**. It combined developer capabilities with storage, computation and networking hosted in Microsoft’s data centers; attendees received a limited community technology preview. ([Microsoft press release](https://news.microsoft.com/source/2008/10/27/microsoft-unveils-windows-azure-at-professional-developers-conference/))
+  - **Windows Azure and SQL Azure reached general availability on February 1, 2010** in 21 countries, allowing production applications with full service-level agreements. ([Microsoft’s launch announcement](https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/))
+  - Cutler was born **March 13, 1942**, so he was **66** at the October 2008 announcement and **67** at the February 2010 launch. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [announcement](https://news.microsoft.com/source/2008/10/27/microsoft-unveils-windows-azure-at-professional-developers-conference/), [launch](https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/))
+- **Photo:** None — reviewer requested an origin timeline instead of the Dave Cutler portrait.
+- **Notes:** Srivastava’s PDC description captures the handoff from NT to cloud: **“Dave is a kernel guy and what you have there is the kernel of the Microsoft Cloud Platform. Kernels don’t demo well… but a good one allows others to create killer apps.”** ([Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
 
 ### Slide 20 — Windows on Xbox
 
-- **On slide:** Photo slide — the Xbox One console centered on white. Caption centered directly below the image: **“Xbox One — 2013”**. No other text.
-- **Goal:** And it runs your games console, too.
+- **On slide:** White background; heading **“Windows on Xbox”** and subheading **“Dave Cutler designed and wrote the Xbox One hypervisor”** above the Xbox One console photo centered on white. Caption centered directly below the photo: **“Xbox One — 2013”**. No other text.
+- **Goal:** Show how NT reached the console through Hyper-V—and Cutler’s hands-on role in that convergence.
 - **Facts:**
-  - The **Xbox One** (2013) based its OS on **Windows 8 Core**, part of Microsoft's "Windows Everywhere" approach. ([source](https://en.wikipedia.org/wiki/Xbox_system_software), [source](https://es.wikipedia.org/wiki/Xbox_One_System_Software))
-  - Its host OS was an optimized version of Microsoft's **Hyper-V** virtualization host; **Cutler joined the Xbox team in 2012** and worked on it. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [source](https://www.zdnet.com/article/microsofts-xbox-one-whats-windows-got-to-do-with-it/))
+  - The **Xbox One** shipped on **November 22, 2013** in North America; its software used a **Windows 8 Core–based foundation**, part of Microsoft's "Windows Everywhere" approach. ([source](https://en.wikipedia.org/wiki/Xbox_system_software), [source](https://es.wikipedia.org/wiki/Xbox_One_System_Software), [Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
+  - Its host OS was an optimized version of Microsoft's **Hyper-V** virtualization host. Microsoft confirmed in **January 2012** that Cutler had moved from Azure to the Xbox team; he was a **Senior Technical Fellow** and joined months before his 70th birthday. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
+  - Microsoft’s own history states that Cutler **“designed and wrote the hypervisor for Xbox One”** and **“wrote the entire bottom of the stack”**—the isolation layer that let console games and apps coexist and helped bridge Xbox and Windows. ([Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
   - Console silicon: the Xbox One's **8-core AMD Jaguar @ 1.75 GHz** — the NT-derived host OS on custom console hardware. ([source](https://fr.wikipedia.org/wiki/Jaguar_(microarchitecture)), [source](https://en.wikipedia.org/wiki/Xbox_One), [Digital Foundry: Xbox One CPU speed increased to 1.75 GHz](https://www.digitalfoundry.net/articles/digitalfoundry-xbox-one-cpu-speed-increased-in-production-hardware), [Eurogamer: eight-core AMD processor @ 1.75 GHz](https://www.eurogamer.net/digitalfoundry-xbox-one-cpu-speed-increased-in-production-hardware))
 - **Photo:** [Xbox One console](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg)
+- **Notes:** The late-career through-line is **NT kernel → Azure cloud hypervisor → Xbox One hypervisor**. ([Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
 
 ---
 
@@ -287,8 +295,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ## Open questions for review
 
-1. Slide count: 21 slides is ~30–40 min of talking. Trim candidates: slide 18 (editions); the GUI detour (slides 7–9) could compress to two slides.
-2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the Windows 95 screenshot (GUIdebook; © Marcin Wichary unless stated otherwise; no explicit reuse license found), the NT 3.1 screenshot (betawiki), other Windows screenshots and *Bliss* need a per-image license check before publishing. The selected Windows 3.0 screenshot requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
+1. Slide count: 21 slides is ~30–40 min of talking. Trim candidates: the GUI detour (slides 7–9) could compress to two slides.
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the Windows 95 screenshot (GUIdebook; © Marcin Wichary unless stated otherwise; no explicit reuse license found), the NT 3.1 screenshot (betawiki), the Windows XP screenshot (GUIdebook; © Marcin Wichary unless stated otherwise; no explicit reuse license found), and other Windows screenshots need a per-image license check before publishing. The selected Windows 3.0 screenshot requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
 3. Cutler photo (slide 14): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
 5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3 and 5 have no caption. Add more or strip all if you prefer.
@@ -296,7 +304,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ---
 
-## Fact-check log (2026-12-21)
+## Fact-check log (2026-12-21; latest review 2026-12-22)
 
 Every claim was re-checked against the linked sources; external (non-Wikipedia) sources were added after the claims where available, and all new links were URL-checked. Corrections made:
 
@@ -306,9 +314,10 @@ Every claim was re-checked against the linked sources; external (non-Wikipedia) 
 - **Slide 14:** MICA described precisely (OS for DEC's PRISM architecture, cancelled 1988, migration path for VAX/VMS customers) instead of "the intended successor to VMS".
 - **Slide 15:** development start set to **1989** (November 1989 in en-wiki), following the **October 1988** decision. Chip path corrected to i860 XR → MIPS R3000 (late 1989) → i386 (1990), with the Alpha 21064 as a shipped NT 3.1 platform; the "NT = N-ten" naming is now attributed to Lucovsky/Plummer (Microsoft also said "New Technology").
 - **Slide 16:** release date set to **July 27, 1993**; minimum RAM set to **12 MB**, the lowest minimum across configurations (recommended **16 MB**).
-- **Slide 19:** "Azure Datacenter edition" corrected to the official "Windows Server 2022 Datacenter: Azure Edition".
+- **Slide 19:** the earlier "Azure Datacenter edition" wording was corrected to "Windows Server 2022 Datacenter: Azure Edition"; the latest review then removed that detail and refocused the slide on **Project Red Dog (2006)**, the **PDC preview (2008)**, **general availability (2010)**, Cutler’s precisely calculated ages and his cloud-hypervisor role, using Microsoft’s own history and launch announcements.
+- **Slides 15, 17, 18 and 20:** the latest review replaced the NT logo with foundation-quality bullets, selected a specific clean GUIdebook XP Pro desktop, replaced the Home/Pro photo with a desktop/server family tree, and added Cutler’s Xbox One hypervisor role. The unresolved *Bliss* "most-viewed photograph" superlative was removed.
 
-Unresolved / wiki-only sourcing: slide 6 (Compaq sales figures) and the *Bliss* "most-viewed photograph" claim (slide 17) rest on Wikipedia only — no suitable external source found. The computerhope and Britannica links return 403 to automated requests but work in a browser.
+Unresolved / wiki-only sourcing: slide 6 (Compaq sales figures) rests on Wikipedia only — no suitable external source found. The computerhope and Britannica links return 403 to automated requests but work in a browser.
 
 **Built slides 1–9:** the fact-check corrections themselves did not change visible on-slide content; slide 8's later Alto replacement is an explicit editorial change.
 
