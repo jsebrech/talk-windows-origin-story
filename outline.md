@@ -115,12 +115,23 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ---
 
-## Chapter 4 — DOS-based Windows & the divorce (1985–1992)
+## Chapter 4 — Windows, OS/2 & the divorce (1985–1995)
 
-### Slide 10 — Windows 1.0: a shell, not an OS
+### Slide 10 — The partnership: OS/2
+
+- **On slide:** Photo slide — OS/2 logo or OS/2 Warp screenshot centered on white. Caption centered directly below the image: **“OS/2”**. No other text.
+- **Goal:** Set up the fork: IBM and Microsoft chose OS/2 as their joint post-DOS future, while Microsoft kept Windows alive as its own separate bet.
+- **Facts:**
+  - In **August 1985** IBM and Microsoft signed a Joint Development Agreement for **OS/2**, code-named **CP/DOS**, as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://www.britannica.com/technology/IBM-OS-2))
+  - IBM announced **OS/2** alongside its **PS/2** line in **April 1987**; OS/2 1.0 shipped in **December 1987** without a graphical interface, which arrived with Presentation Manager in **OS/2 1.1 in October 1988**. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/))
+  - Microsoft nevertheless kept developing Windows. Mark Shavlik, who worked on Microsoft's OS/2 team from **1986 to 1990**, recalled that his team saw OS/2 as **"clearly the way forward"** and did not take Windows seriously—even while Gates kept Windows alive as a second bet. ([Mark Shavlik's recollection, OS/2 Museum](https://www.os2museum.com/wp/os2-history/))
+- **Photo:** [OS/2 Warp 3 running in 86Box](https://commons.wikimedia.org/wiki/File:86Box_with_OS2_Warp_3_installed_and_running_3270_Telnet.png) or the [OS/2 logo](https://commons.wikimedia.org/wiki/File:Os2logo.svg)
+- **Notes:** Key setup: **OS/2 was the anointed future; Windows was the hedge.** The joint agreement came three months before Windows 1.0 shipped.
+
+### Slide 11 — Windows 1.0: a shell, not an OS
 
 - **On slide:** Photo slide — the Windows 1.0 screenshot centered on white (max 90% width). Caption centered directly below the image: **“Windows 1.0 — 1985”**. No other text.
-- **Goal:** Windows arrives as Microsoft's answer to the Mac's GUI — but as a shell *on top of* DOS, not a new OS.
+- **Goal:** Microsoft's own GUI hedge reaches customers three months after the OS/2 agreement—but as a shell *on top of* DOS, not the chosen replacement for it.
 - **Facts:**
   - **Windows 1.0** shipped on **November 20, 1985** for **$99** (≈ **€290** today). It was not a complete operating system but an **"operating environment"** extending MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_1.0), [source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://www.computerhope.com/history/windows.htm))
   - It was initially named **"Interface Manager"**; marketing head **Rowland Hanson** argued "Windows" would sell better. ([source](https://en.wikipedia.org/wiki/Windows_9x), [source](https://en.wikipedia.org/wiki/Rowland_Hanson), [source](https://en.wikipedia.org/wiki/Windows_1.0))
@@ -128,50 +139,44 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - Minimum hardware: an **8088 @ 4.77 MHz** PC with just **256 KB RAM** and MS-DOS 2.0 — a graphical shell on hardware built for text. ([source](https://es.wikipedia.org/wiki/Windows_1.0), [source](https://sv.wikipedia.org/wiki/IBM_PC))
 - **Photo:** [Windows 1.0 screenshot — MS-DOS Executive with tiled windows](https://upload.wikimedia.org/wikipedia/vi/4/4e/Windows1.0.png) (verified: Clock, Reversi, Write). File page: [vi.wikipedia](https://vi.wikipedia.org/wiki/Tập_tin:Windows1.0.png). ⚠️ check license (local wiki upload).
 
-### Slide 11 — Windows 3.0: the breakthrough
+### Slide 12 — Windows 3.0: the breakthrough
 
 - **On slide:** Photo slide — a Windows 3.0 screenshot (Program Manager) centered on white. Caption centered directly below the image: **“Windows 3.0 — 1990”**. No other text.
-- **Goal:** The moment Windows became a real product — and the moment that later poisoned the IBM relationship.
+- **Goal:** The turning point: Windows 3.0 wins on the PCs and DOS programs customers already have, giving Microsoft the confidence to back its own platform over OS/2.
 - **Facts:**
-  - **Windows 3.0** was released on **May 22, 1990** and scored a significant success, adding **virtual memory** and better multitasking of old DOS software. ([source](https://www.computerhope.com/history/windows.htm), [source](https://en.wikipedia.org/wiki/Windows_9x))
+  - **Windows 3.0** was released on **May 22, 1990** and sold **millions of copies in its first year**, adding **virtual memory** and better multitasking of old DOS software. ([source](https://www.computerhope.com/history/windows.htm), [source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://en.wikipedia.org/wiki/Windows_9x))
+  - It was technically weaker than OS/2—without real process protection—but it ran on the **PCs customers already owned** and gave their **existing DOS programs** a graphical interface; OS/2 needed more memory and had few applications. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-2-and-1-3/))
   - Windows 3.1 followed on **April 6, 1992**, dropping real-mode support. ([source](https://en.wikipedia.org/wiki/Windows_9x))
   - Each mode mapped to a CPU class: real mode on 8088, standard mode on the **80286** (IBM PC/AT, **6 MHz**, 1984), and full **386 enhanced mode with virtual memory** only on the 32-bit **80386** — first shipped in Compaq's **Deskpro 386 @ 16 MHz** (1986). ([source](https://en.wikipedia.org/wiki/Windows_3.0), [source](https://pl.wikipedia.org/wiki/IBM_PC/AT), [source](https://en.wikipedia.org/wiki/Compaq_Deskpro_386))
 - **Photo:** [Windows 3.1 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_3.1_screenshots)
+- **Notes:** The causal hinge: customers validate **Windows**, not OS/2. Microsoft's own product is now too successful to treat as merely a hedge.
 
-### Slide 12 — Windows 95: the phenomenon
+### Slide 13 — The split
+
+- **On slide:** Two SVG logos side by side, centered: the OS/2 logo on the left, the waving Windows flag on the right. No caption, no other text.
+- **Goal:** Windows 3.x makes Microsoft strong enough to go alone: IBM keeps OS/2; Microsoft keeps Windows and turns NT OS/2 into Windows NT.
+- **Facts:**
+  - The OS/2 Museum's history calls Windows 3.0's success the **"final blow"** to the partnership: in **1990** Microsoft felt increasingly constrained but strong enough to continue on its own, focusing on **Windows 3.0 and NT** while IBM continued OS/2. ([OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-2-and-1-3/))
+  - IBM continued developing **OS/2**; Microsoft recast its unreleased **OS/2 3.0**, internally known as **"NT OS/2"**, as **Windows NT**. ([source](https://en.wikipedia.org/wiki/Microsoft_Windows_version_history), [OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-1-2-and-1-3/))
+  - By **spring 1992** the split was visible in rival releases: IBM's **OS/2 2.0** introduced the **Workplace Shell**, with drag-into-folders and right-click context menus, while Microsoft shipped **Windows 3.1**. ([OS/2 Museum](https://www.os2museum.com/wp/os2-history/os2-2-0/), [source](https://en.wikipedia.org/wiki/Windows_9x))
+- **Photo:** [OS/2 logo](https://commons.wikimedia.org/wiki/File:Os2logo.svg) and [waving Windows flag](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg), side by side.
+- **Notes:** Key story beat: "Microsoft didn't just keep Windows. It kept the secret project that was supposed to be OS/2's future."
+
+### Slide 14 — Windows 95: the phenomenon
 
 - **On slide:** Photo slide — a Windows 95 desktop screenshot centered on white. Caption centered directly below the image: **“Windows 95 — 1995”**. No other text.
-- **Goal:** The biggest consumer launch in the story; still DOS underneath.
+- **Goal:** The payoff of going alone: Windows 95 becomes the biggest consumer launch in the story—still DOS underneath.
 - **Facts:**
   - **Windows 95** reached retail on **August 24, 1995** and sold **over one million copies within four days** (en-wiki says "shipped"). ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://www.computerhope.com/history/windows.htm), [Nostalgia Nerd: Windows 95's big deal](https://www.nostalgianerd.com/windows-95-big-deal/), [TechSpot: Windows 95 at 30](https://www.techspot.com/news/109200-windows-95-30-how-one-os-changed-pc.html))
   - It introduced the **Start menu, taskbar, Windows Explorer**, long filenames and **Plug and Play**, and moved to a **32-bit preemptive** architecture — while still booting from MS-DOS. ([source](https://en.wikipedia.org/wiki/Windows_95), [source](https://fr.wikipedia.org/wiki/Windows_95))
   - The startup sound was composed by **Brian Eno**; the launch campaign used the Rolling Stones' **"Start Me Up"**. ([source](https://fr.wikipedia.org/wiki/Windows_95), [source](https://en.wikipedia.org/wiki/Windows_95))
   - Official minimum: **386DX** with **4 MB RAM** and 50 MB disk; Microsoft recommended a **486 with 8 MB** for acceptable performance. ⚠️ Fact-check: dropped the draft's "as slow as 12–16 MHz" clock range — not supported by the source. ([source](https://en.wikipedia.org/wiki/Windows_95))
 - **Photo:** [Windows 95 screenshots category](https://commons.wikimedia.org/wiki/Category:Windows_95_screenshots)
-- **Notes:** Bridge to what was happening meanwhile: the **NT skunkworks** — the replacement for this DOS-based line was being built in secret (chapter 5).
-
-### Slide 13 — The partnership: OS/2
-
-- **On slide:** Photo slide — OS/2 logo or OS/2 Warp screenshot centered on white. Caption centered directly below the image: **“OS/2”**. No other text.
-- **Goal:** Microsoft and IBM were supposed to build the future *together*.
-- **Facts:**
-  - In **August 1985** IBM and Microsoft agreed to build **OS/2** together as the successor to MS-DOS, with protected memory and real multitasking. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://www.britannica.com/technology/IBM-OS-2))
-- **Photo:** [OS/2 Warp 3 running in 86Box](https://commons.wikimedia.org/wiki/File:86Box_with_OS2_Warp_3_installed_and_running_3270_Telnet.png) or the [OS/2 logo](https://commons.wikimedia.org/wiki/File:Os2logo.svg)
-
-### Slide 14 — The split
-
-- **On slide:** Two SVG logos side by side, centered: the OS/2 logo on the left, the waving Windows flag on the right. No caption, no other text.
-- **Goal:** Windows' success destroyed the partnership; Microsoft walked away with both prized assets.
-- **Facts:**
-  - Microsoft concluded users wanted **Windows**, and the partnership came apart over how to position OS/2 against it. ([source](https://www.geschichte-der-informatik.de/articles/dead_end_os2/))
-  - The divorce took place around **1990–1992**: IBM took sole responsibility for 32-bit OS/2; Microsoft kept Windows and took over development of **OS/2 3.0**, internally known as **"NT OS/2"**. ([source](https://www.theregister.com/Print/2012/11/27/the_os_wars_os2_25years_old/), [source](https://arstechnica.com/information-technology/2019/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/3/), [source](https://archive.seattletimes.com/archive/19920629/1499582/computers----microsoft-ibm-set-battle-lines----divorce-is-deeper-than-first-thought), [source](https://en.wikipedia.org/wiki/Windows_NT))
-  - IBM's OS/2 2.0 (April 1992) introduced the **Workplace Shell**, pioneering drag-into-folders and right-click context menus. ([source](https://www.britannica.com/technology/IBM-OS-2))
-- **Photo:** [OS/2 logo](https://commons.wikimedia.org/wiki/File:Os2logo.svg) and [waving Windows flag](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg), side by side.
-- **Notes:** Key story beat: "Microsoft didn't just keep Windows. It kept the secret project that was supposed to be OS/2's future."
+- **Notes:** Narrative payoff: Windows 95 is the consumer future Microsoft chose **after the split**. Now rewind to **1988** for chapter 5: while the DOS-based line evolved toward 95, Cutler's NT team was building its replacement in parallel.
 
 ---
 
-## Chapter 5 — The NT Skunkworks (1988–1993)
+## Chapter 5 — The NT Skunkworks: meanwhile (1988–1993)
 
 ### Slide 15 — Dave Cutler leaves DEC
 
@@ -181,6 +186,13 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - **Dave Cutler**, architect of DEC's **RSX-11M** and **VMS**, left Digital Equipment Corporation for Microsoft in **October 1988** and led the development of Windows NT. ([source](https://en.wikipedia.org/wiki/Dave_Cutler))
   - DEC had just cancelled **PRISM** and Cutler's next-generation OS **MICA** in **1988** — MICA was the operating system for DEC's PRISM architecture and a migration path for VAX/VMS customers, not simply "the intended successor to VMS". ([source](https://en.wikipedia.org/wiki/DEC_MICA), [source](https://www.basicinputoutput.com/2014/10/the-inside-story-of-windows-nt.html))
 - **Photo:** **[George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://upload.wikimedia.org/wikipedia/commons/c/c3/George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg)** (2008) — [Commons file page](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), **public domain**. Alternates: [Cutler at a Windows Azure event](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG) (also used on slide 20), the machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg).
+- **Notes:** Character anecdotes from G. Pascal Zachary's [*Showstopper!*](https://archive.org/details/showstopperbreak00zach)—pick two or three if time is tight:
+  - **The outsider:** Cutler listed **"Supreme Commander"** on his business card, called Microsoft **"Microslop"** and thought Gates overrated: the DEC legend did not arrive overawed by his new employer. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
+  - **The pounding match:** During one heated NT meeting, Cutler pounded the table. Steve Ballmer smacked a door and yelled, **"Don't pound... I can pound, too, and just as loud."** The clash captures both Cutler's combative intensity and his collision with Microsoft culture. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
+  - **Gates's awe:** Gates called Cutler **"the ultimate professional"** and admitted, **"Before you go to see Dave, you think, 'Jeez, am I going to say something stupid?'"** Cutler could be abrasive, but even Gates treated his technical judgment as formidable. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
+  - **Criticism as a badge of honor:** During the final crunch, Cutler was in the office from **6 a.m. to late at night nearly seven days a week**. Engineer Kyle Shannon said, **"He only yells at people he likes"**; even shrill criticism stung but felt rewarding because it meant Cutler had noticed your work. ([Stanford's *NT Story*, quoting *Showstopper!*](https://cs.stanford.edu/people/eroberts/cs181/projects/crunchmode/nt-story.html))
+  - **Unix as Moriarty:** A colleague who had worked with Cutler for nearly two decades called Unix his **"lifelong foe"** and **"Moriarty"**; Cutler regarded it as a **"junk operating system designed by a committee of Ph.D.s."** NT's portability and reliability were therefore a personal crusade, not just market requirements. ([Coding Horror's *Showstopper!* excerpts](https://blog.codinghorror.com/showstopper/))
+  - **Already looking past NT:** Cutler said, **"My motivation is I like to do this stuff... I like to get [my code] done and see it work,"** and predicted that ten years later people would be designing another system while bemoaning compatibility with NT—the restless craftsman was already thinking about what would replace his own achievement. ([Coding Horror's *Showstopper!* excerpts](https://blog.codinghorror.com/showstopper/))
 
 ### Slide 16 — The secret project
 
@@ -267,7 +279,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the NT 3.1 screenshot (betawiki), Windows screenshots and *Bliss* need a per-image license check before publishing.
 3. Cutler photo (slide 15): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
-5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3, 5 and 14 have no caption. Add more or strip all if you prefer.
+5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3, 5 and 13 have no caption. Add more or strip all if you prefer.
 6. Slide 4 image: the Smithsonian blocks automated downloads (request verification), so the built slide currently uses the Commons CC-BY alternate in `images/ibm-pc-5150.jpg` — drop the Smithsonian photo into that filename to swap.
 
 ---
@@ -278,7 +290,7 @@ Every claim was re-checked against the linked sources; external (non-Wikipedia) 
 
 - **Slide 3:** the "$35 per copy" was Microsoft's per-copy **royalty** from MITS, not the retail price; retail Altair BASIC listed at $60–$350 (October 1975). Both are now stated. Allen's "eight weeks" development time is his own recollection; fr-wiki compresses it to thirty days.
 - **Slide 5:** removed the unsupported precise claim "renamed MS-DOS on July 27, 1981". Sources support: $25,000 non-exclusive license (December 1980), Paterson hired May 1981, $50,000 buyout of all rights (July 1981), Microsoft's version marketed as MS-DOS.
-- **Slide 12:** dropped the unsupported "386DX as slow as 12–16 MHz" range; official minimum is 386DX / 4 MB RAM / 50 MB disk, recommended 486 / 8 MB. Noted that en-wiki says "shipped" (not "sold") one million copies in four days.
+- **Slide 14:** dropped the unsupported "386DX as slow as 12–16 MHz" range; official minimum is 386DX / 4 MB RAM / 50 MB disk, recommended 486 / 8 MB. Noted that en-wiki says "shipped" (not "sold") one million copies in four days.
 - **Slide 15:** MICA described precisely (OS for DEC's PRISM architecture, cancelled 1988, migration path for VAX/VMS customers) instead of "the intended successor to VMS".
 - **Slide 16:** development start set to **1989** (November 1989 in en-wiki), following the **October 1988** decision. Chip path corrected to i860 XR → MIPS R3000 (late 1989) → i386 (1990), with the Alpha 21064 as a shipped NT 3.1 platform; the "NT = N-ten" naming is now attributed to Lucovsky/Plummer (Microsoft also said "New Technology").
 - **Slide 17:** release date set to **July 27, 1993**; minimum RAM set to **12 MB**, the lowest minimum across configurations (recommended **16 MB**).
