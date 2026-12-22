@@ -436,6 +436,18 @@ body {
     stroke-width: 3;
 }
 
+.timeline__dotted {
+    fill: none;
+    stroke: var(--color-accent);
+    stroke-width: 4;
+    stroke-dasharray: 0.1 8;
+    stroke-linecap: round;
+}
+
+.timeline__arrowhead {
+    fill: var(--color-accent);
+}
+
 .slide .timeline-note {
     max-width: none;
     margin: 1.5rem auto 0;

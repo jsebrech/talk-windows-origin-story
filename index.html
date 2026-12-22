@@ -9,7 +9,7 @@
     <meta name="theme-color" content="#ffffff">
     <link rel="manifest" href="manifest.json">
     <title>Breaking Windows</title>
-    <link rel="stylesheet" href="css/style.css?v=10">
+    <link rel="stylesheet" href="css/style.css?v=11">
 </head>
 <body>
     <div class="presentation">
@@ -137,7 +137,7 @@
                     <h2 class="slide__heading slide__heading--centered">Windows family timeline</h2>
                     <svg class="timeline timeline--family timeline--desktop" viewBox="0 0 1600 810" role="img" aria-labelledby="family-svg-title family-svg-desc">
                         <title id="family-svg-title">Windows family timeline</title>
-                        <desc id="family-svg-desc">A timeline from 1985 to today with three swimlanes. DOS-based Windows runs from 1.x/2.x in 1985 through 3.x, 95 and 98, ending at Me in 2000. NT desktop runs from NT 3.x in 1993 through NT 4.0, 2000 Professional, XP, Vista, 7, 8/8.1, 10 and 11 in 2021. NT server runs from NT 3.x Server in 1993 through Server 2025. A convergence arrow links the end of the DOS line at Me (2000) to XP (2001) on the NT desktop lane; a note below the diagram explains that XP replaces the DOS-based line.</desc>
+                        <desc id="family-svg-desc">A timeline from 1985 to today with three swimlanes. DOS-based Windows runs from 1.x/2.x in 1985 through 3.x, 95 and 98, ending at Me in 2000. NT desktop runs from NT 3.x in 1993 through NT 4.0, 2000 Professional, XP, Vista, 7, 8/8.1, 10 and 11 in 2021. NT server runs from NT 3.x Server in 1993 through Server 2025. A dotted arrow connects the Me (2000) dot to the XP (2001) dot, showing that XP replaces the DOS-based line.</desc>
                         <defs>
                             <marker id="family-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
                                 <path d="M 0 0 L 10 5 L 0 10 z" fill="#0078d4"/>
@@ -182,10 +182,10 @@
                         <text class="timeline__lane-label" x="110" y="628">NT server</text>
                         <line class="timeline__arrow" x1="150" y1="240" x2="650" y2="240"/>
                         <line class="timeline__arrow" x1="650" y1="226" x2="650" y2="254"/>
-                        <text class="timeline__node-years" x="650" y="272" text-anchor="middle">END</text>
+                        <text class="timeline__node-years" x="658" y="245" text-anchor="start">END</text>
                         <line class="timeline__arrow" x1="406" y1="490" x2="1500" y2="490" marker-end="url(#family-arrow)"/>
                         <line class="timeline__arrow" x1="406" y1="700" x2="1500" y2="700" marker-end="url(#family-arrow)"/>
-                        <path class="timeline__branch" d="M 630 310 C 630 345, 662 348, 662 372" marker-end="url(#family-arrow)"/>
+                        <path class="timeline__dotted" d="M 630 240 L 662 468"/>
                         <circle class="timeline__node" cx="150" cy="240" r="10"/>
                         <circle class="timeline__node" cx="310" cy="240" r="10"/>
                         <circle class="timeline__node" cx="470" cy="240" r="10"/>
@@ -222,10 +222,10 @@
                         <text class="timeline__node-years" x="406" y="472" text-anchor="middle">1993–1995</text>
                         <text class="timeline__node-name" x="502" y="450" text-anchor="middle">NT 4.0</text>
                         <text class="timeline__node-years" x="502" y="472" text-anchor="middle">1996</text>
-                        <text class="timeline__node-name" x="630" y="522" text-anchor="middle">2000 Professional</text>
-                        <text class="timeline__node-years" x="630" y="544" text-anchor="middle">2000</text>
-                        <text class="timeline__node-name" x="662" y="450" text-anchor="middle">XP</text>
-                        <text class="timeline__node-years" x="662" y="472" text-anchor="middle">2001</text>
+                        <text class="timeline__node-name" x="622" y="522" text-anchor="end">2000 Professional</text>
+                        <text class="timeline__node-years" x="622" y="544" text-anchor="end">2000</text>
+                        <text class="timeline__node-name" x="670" y="522" text-anchor="start">XP</text>
+                        <text class="timeline__node-years" x="670" y="544" text-anchor="start">2001</text>
                         <text class="timeline__node-name" x="854" y="450" text-anchor="middle">Vista</text>
                         <text class="timeline__node-years" x="854" y="472" text-anchor="middle">2007</text>
                         <text class="timeline__node-name" x="918" y="450" text-anchor="middle">7</text>
@@ -252,7 +252,8 @@
                         <text class="timeline__node-years" x="1142" y="754" text-anchor="middle">2016 / 2018 / 2021</text>
                         <text class="timeline__node-name" x="1398" y="660" text-anchor="middle">2025</text>
                         <text class="timeline__node-years" x="1398" y="682" text-anchor="middle">2024</text>
-                    </svg>
+                        <polygon class="timeline__arrowhead" points="662,482 655,468 669,468"/>
+                        </svg>
                     <div class="timeline-mobile">
                         <section class="timeline-lane">
                             <h3>DOS-based Windows</h3>
@@ -266,8 +267,8 @@
                             <h3>NT server</h3>
                             <p>NT 3.x Server (1993–1995) → NT 4.0 Server (1996) → 2000 Server (2000) → Server 2003 (2003) → 2008 / R2 (2008 / 2009) → 2012 / R2 (2012 / 2013) → 2016 / 2019 / 2022 (2016 / 2018 / 2021) → 2025 (2024)</p>
                         </section>
+                        <p class="timeline-mobile__convergence"><strong>Me (2000) → XP (2001)</strong><br>XP replaces the DOS-based line</p>
                     </div>
-                    <p class="timeline-note"><strong>Me (2000) → XP (2001)</strong> — XP replaces the DOS-based line</p>
                 </div>
             </section>
 
