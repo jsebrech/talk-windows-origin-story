@@ -185,6 +185,10 @@ body {
     max-width: 90%;
 }
 
+.slide__image--nt {
+    max-width: min(90%, 800px);
+}
+
 .slide__caption {
     margin-top: 1.25rem;
     font-size: 0.95rem;
@@ -306,5 +310,245 @@ body {
     .slide.active,
     .progress__bar {
         transition: none;
+    }
+}
+
+.slide__content--wide {
+    max-width: 1500px;
+}
+
+.slide__content--scroll {
+    max-height: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+}
+
+.slide__heading--centered {
+    text-align: center;
+}
+
+.slide__list--goals {
+    width: min(100%, 850px);
+    margin: 0 auto;
+    text-align: left;
+}
+
+.slide__list strong {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+.slide--timeline {
+    --slide-padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.timeline {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.timeline--family {
+    max-height: 64vh;
+}
+
+.timeline--azure {
+    max-width: 1200px;
+    max-height: 58vh;
+    margin: 0 auto;
+}
+
+.timeline__lane-bg {
+    fill: #f5f5f5;
+    stroke: var(--color-border);
+    stroke-width: 2;
+}
+
+.timeline__lane-label {
+    fill: var(--color-text);
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.timeline__text {
+    fill: var(--color-text);
+    font-size: 24px;
+}
+
+.timeline__convergence {
+    fill: var(--color-accent);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.timeline__arrow {
+    fill: none;
+    stroke: var(--color-accent);
+    stroke-width: 4;
+}
+
+.timeline__node {
+    fill: var(--color-accent);
+}
+
+.timeline__year {
+    fill: var(--color-accent);
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.timeline-mobile {
+    display: none;
+}
+
+.xbox-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: center;
+}
+
+.xbox-list {
+    font-size: clamp(0.95rem, 1.8vw, 1.2rem);
+}
+
+.xbox-list li {
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+}
+
+.xbox-figure .slide__image {
+    max-width: 100%;
+    max-height: 55vh;
+}
+
+.slide--xbox .slide__heading {
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 800px) {
+    .timeline--desktop {
+        display: none;
+    }
+
+    .timeline-mobile {
+        display: grid;
+        gap: 1rem;
+    }
+
+    .timeline-lane,
+    .timeline-milestone {
+        padding: 1rem;
+        border: 1px solid var(--color-border);
+        border-radius: 12px;
+        background: #fafafa;
+    }
+
+    .timeline-lane h3,
+    .timeline-milestone h3 {
+        margin-bottom: 0.35rem;
+        color: var(--color-accent);
+        font-size: 1.1rem;
+    }
+
+    .timeline-lane p,
+    .timeline-milestone p {
+        max-width: none;
+        color: var(--color-text);
+        font-size: clamp(0.9rem, 2.8vw, 1.05rem);
+        line-height: 1.45;
+    }
+
+    .timeline-mobile__convergence {
+        max-width: none;
+        padding: 0.75rem 1rem;
+        border-left: 4px solid var(--color-accent);
+        background: #f0f7ff;
+        color: var(--color-accent);
+        text-align: center;
+    }
+
+    .timeline-mobile--azure {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-milestone {
+        text-align: center;
+    }
+
+    .timeline-milestone h3 {
+        font-size: 1.6rem;
+    }
+
+    .timeline-milestone:not(:last-child)::after {
+        content: "↓";
+        display: block;
+        margin-top: 0.5rem;
+        color: var(--color-accent);
+        font-size: 1.5rem;
+    }
+
+    .xbox-layout {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .xbox-figure {
+        order: 2;
+    }
+
+    .xbox-figure .slide__image {
+        max-height: 32vh;
+    }
+
+    .xbox-list {
+        font-size: clamp(0.9rem, 2.8vw, 1.05rem);
+    }
+
+    .xbox-list li {
+        padding-top: 0.45rem;
+        padding-bottom: 0.45rem;
+    }
+
+    .slide--xbox .slide__heading {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+}
+
+@media (max-width: 600px) {
+    .slide__list--goals {
+        font-size: clamp(0.9rem, 4vw, 1.05rem);
+    }
+
+    .slide__list--goals li {
+        padding-top: 0.55rem;
+        padding-bottom: 0.55rem;
+        padding-left: 1.25rem;
+    }
+
+    .slide--content .slide__heading {
+        margin-bottom: 0.75rem;
+    }
+}
+
+@media (max-height: 600px) and (min-width: 801px) {
+    .timeline--family {
+        max-height: 58vh;
+    }
+
+    .timeline--azure {
+        max-height: 52vh;
+    }
+
+    .xbox-figure .slide__image {
+        max-height: 45vh;
+    }
+
+    .slide__heading {
+        margin-bottom: 0.75rem;
     }
 }

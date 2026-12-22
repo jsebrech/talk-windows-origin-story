@@ -4,7 +4,7 @@ Working conventions for anyone (human or agent) editing this repository.
 
 ## Project
 
-GitHub Pages slide deck for the talk **"Breaking Windows — The 50 year story from Altair to Azure"**. Raw HTML/CSS/JS (no framework), responsive, navigable by keyboard, mouse and touch, Metro-inspired clean design on a white background. The deck lives in `index.html`, `css/style.css`, `js/presentation.js` and is built from the On slide lines in `outline.md`; slides 1–13 (through chapter 4) are implemented, the remaining slides are pending.
+GitHub Pages slide deck for the talk **"Breaking Windows — The 50 year story from Altair to Azure"**. Raw HTML/CSS/JS (no framework), responsive, navigable by keyboard, mouse and touch, Metro-inspired clean design on a white background. The deck lives in `index.html`, `css/style.css`, `js/presentation.js` and is built from the On slide lines in `outline.md`; all 20 slides are implemented.
 
 ## Content workflow
 

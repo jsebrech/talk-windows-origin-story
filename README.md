@@ -9,3 +9,13 @@ Slides for the Microsoft Windows origin story
 - **Windows 95:** [Desktop with applications](https://guidebookgallery.org/pics/gui/desktop/full/win95.png) from [GUIdebook’s Windows 95 gallery](https://guidebookgallery.org/screenshots/win95/#full), saved unmodified as `images/windows-95-guidebook.png`. The source image includes a vertical “Windows95” watermark. GUIdebook states © 2002–2006 Marcin Wichary unless stated otherwise; no explicit reuse license was found. Windows 95 © Microsoft.
 
 For the Windows 3.0 screenshot: **Used with permission from Microsoft.** The image is unaltered except for resizing, as required by its source page.
+
+## Chapter 5 image credits
+
+- **Dave Cutler:** [George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), photographed by Ryan K. Morris on 29 September 2008. Public domain as a US federal government work; saved at 1280×850 as `images/dave-cutler-2008.jpg`.
+- **Windows NT 3.1:** [Desktop with File Manager and Program Manager](https://en.wikipedia.org/wiki/File:Windows_NT_3.1.png), saved unmodified as `images/windows-nt-3.1-desktop.png`. This is an accessible substitute for the reviewer-selected BetaWiki RTM image, whose file page and direct file returned 403 to automated requests. Enlarged edge and corner checks found no watermark. **Used with permission from Microsoft.** The source permits educational use without alteration except resizing.
+
+## Chapter 6 image credits
+
+- **Xbox One:** [Xbox-One-Console-FL.jpg](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg), photographed by **Evan-Amos** and released into the **public domain**. Saved at 1280×879 as `images/xbox-one-console.jpg`. The file is dated 21 September 2015; the slide caption refers to the console’s 2013 release.
+- **Windows family and Azure timelines:** original inline SVG and responsive HTML created for this deck; no external images.

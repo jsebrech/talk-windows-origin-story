@@ -190,12 +190,12 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 14 — Dave Cutler leaves DEC
 
-- **On slide:** Photo slide — the public-domain White House portrait of Dave Cutler centered on white. Caption centered directly below the image: **“Dave Cutler — 2008”** (the photo's own date). No other text.
+- **On slide:** Photo slide — the public-domain White House portrait of Dave Cutler (`images/dave-cutler-2008.jpg`) centered on white. Caption centered directly below the image: **“Dave Cutler — 2008”** (the photo's own date). No other text.
 - **Goal:** Introduce the legend who built the kernel everything runs on today.
 - **Facts:**
   - **Dave Cutler**, architect of DEC's **RSX-11M** and **VMS**, left Digital Equipment Corporation for Microsoft in **October 1988** and led the development of Windows NT. ([source](https://en.wikipedia.org/wiki/Dave_Cutler))
   - DEC had just cancelled **PRISM** and Cutler's next-generation OS **MICA** in **1988** — MICA was the operating system for DEC's PRISM architecture and a migration path for VAX/VMS customers, not simply "the intended successor to VMS". ([source](https://en.wikipedia.org/wiki/DEC_MICA), [source](https://www.basicinputoutput.com/2014/10/the-inside-story-of-windows-nt.html))
-- **Photo:** **[George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://upload.wikimedia.org/wikipedia/commons/c/c3/George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg)** (2008) — [Commons file page](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), **public domain**. Alternates: [Cutler at a Windows Azure event](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG), the machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg).
+- **Photo:** **[George W. Bush presents the National Medal of Technology and Innovation to Dave Cutler](https://upload.wikimedia.org/wikipedia/commons/c/c3/George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg)** (2008) — [Commons file page](https://commons.wikimedia.org/wiki/File:George_W._Bush_presents_the_National_Medal_of_Technology_and_Innovation_to_Dave_Cutler.jpg), **public domain** as a US federal government work. Photo by Ryan K. Morris; saved at 1280×850 as `images/dave-cutler-2008.jpg`. Alternates: [Cutler at a Windows Azure event](https://commons.wikimedia.org/wiki/File:DavidCutler_WindowsAzure.JPG), the machine behind VMS: [DEC VAX-11/750](https://commons.wikimedia.org/wiki/File:VAX-11-750.jpg).
 - **Notes:** Character anecdotes from G. Pascal Zachary's [*Showstopper!*](https://archive.org/details/showstopperbreak00zach)—pick two or three if time is tight:
   - **The outsider:** Cutler listed **"Supreme Commander"** on his business card, called Microsoft **"Microslop"** and thought Gates overrated: the DEC legend did not arrive overawed by his new employer. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
   - **The pounding match:** During one heated NT meeting, Cutler pounded the table. Steve Ballmer smacked a door and yelled, **"Don't pound... I can pound, too, and just as loud."** The clash captures both Cutler's combative intensity and his collision with Microsoft culture. ([Seattle Times review quoting *Showstopper!*](https://archive.seattletimes.com/archive/19941107/1940412/its-a-showstopper))
@@ -220,7 +220,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 16 — Windows NT 3.1 ships
 
-- **On slide:** Photo slide — the Windows NT 3.1 RTM desktop screenshot centered on white (max 90% width). Caption centered directly below the image: **“Windows NT 3.1 — 1993”**. No other text.
+- **On slide:** Photo slide — the Windows NT 3.1 desktop with File Manager and Program Manager (`images/windows-nt-3.1-desktop.png`) centered on white (max 90% width). Caption centered directly below the image: **“Windows NT 3.1 — 1993”**. No other text.
 - **Goal:** The new foundation arrives — wearing a familiar face.
 - **Facts:**
   - **Windows NT 3.1** was released on **July 27, 1993**, using the **Windows 3.1 interface** over an entirely new kernel. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1), [source](https://en.wikipedia.org/wiki/Windows_9x))
@@ -228,7 +228,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - NT's reported **development cost: $150 million** (≈ **€325 million** today) — 250 programmers wrote 5.6 million lines of code. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - Steep hardware gate: x86 minimum **386 @ 25 MHz** with **12 MB RAM** — the lowest RAM minimum for any NT 3.1 configuration — plus 75 MB disk and VGA (recommended **486, 16 MB**); the high requirements limited sales at launch. ([source](https://en.wikipedia.org/wiki/Windows_NT_3.1))
   - The definitive account of the project is **G. Pascal Zachary's *Showstopper!*** (1994). ([source](https://en.wikipedia.org/wiki/Showstopper!), [Internet Archive: Showstopper!](https://archive.org/details/showstopperbreak00zach))
-- **Photo:** [Windows NT 3.1 RTM desktop screenshot](https://betawiki.net/wiki/Special:FilePath/WindowsNT31-RTM-Desktop.png) (chosen by reviewer) — file page + license: [betawiki.net](https://betawiki.net/wiki/File:WindowsNT31-RTM-Desktop.png#mw-jump-to-license). ⚠️ check license.
+- **Photo:** [Windows NT 3.1 desktop with File Manager and Program Manager](https://en.wikipedia.org/wiki/File:Windows_NT_3.1.png) — accessible substitute for the reviewer-selected BetaWiki RTM image, whose file page and direct file returned 403 to automated requests. Verified 400×300 screenshot with File Manager, Program Manager and Accessories; enlarged edge and corner checks found no watermark. Microsoft product screenshot used with permission; non-free/no derivatives. Saved unmodified as `images/windows-nt-3.1-desktop.png`; include the attribution **"Used with permission from Microsoft."**
 
 ---
 
@@ -264,7 +264,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ### Slide 19 — Xbox One: Windows at the core
 
-- **On slide:** White background; heading **“Xbox One: Windows at the core”** above a two-column layout that stacks on narrow screens. Left: six bullets — **“Windows 8 Core foundation (2013)”**, **“DirectX graphics, optimized for Xbox”**, **“Hyper-V-derived host OS”**, **“Exclusive partition — games”**, **“Shared partition — apps + dashboard”**, and **“First Xbox generation with Cutler — 71 at launch; wrote the hypervisor”**. Right: the Xbox One console photo, with caption **“Xbox One — 2013”** centered directly below it. No other text.
+- **On slide:** White background; heading **“Xbox One: Windows at the core”** above a two-column layout that stacks on narrow screens. Left: six bullets — **“Windows 8 Core foundation (2013)”**, **“DirectX graphics, optimized for Xbox”**, **“Hyper-V-derived host OS”**, **“Exclusive partition — games”**, **“Shared partition — apps + dashboard”**, and **“First Xbox generation with Cutler — 71 at launch; wrote the hypervisor”**. Right: the Xbox One console photo (`images/xbox-one-console.jpg`), with caption **“Xbox One — 2013”** centered directly below it. No other text.
 - **Goal:** Explain why the story starts at Xbox One—the first console generation with Cutler—and how Windows 8 Core, DirectX and a Hyper-V-derived host brought NT to Xbox.
 - **Facts:**
   - **Why start at Xbox One:** the original **Xbox (2001)** and **Xbox 360 (2005)** already used heavily modified Windows software, but both predated Cutler’s **January 2012** move to Xbox. **Xbox One**, announced in **May 2013** and launched that November, was the first console generation with him on the team—not the first Windows-based console. ([source](https://en.wikipedia.org/wiki/Xbox_system_software), [source](https://en.wikipedia.org/wiki/Xbox), [source](https://en.wikipedia.org/wiki/Dave_Cutler), [source](https://en.wikipedia.org/wiki/Xbox_One))
@@ -274,7 +274,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
   - Microsoft’s own history states that Cutler **“designed and wrote the hypervisor for Xbox One”** and **“wrote the entire bottom of the stack”**—the isolation layer that let console games and apps coexist and helped bridge Xbox and Windows. ([Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
   - Cutler was born **March 13, 1942**, so he was **71** when Xbox One launched on **November 22, 2013**. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [Xbox Wire launch announcement](https://news.xbox.com/en-us/2013/09/04/xbox-one-to-launch-on-november-22-2013-in-13-markets/))
   - Console silicon: the Xbox One's **8-core AMD Jaguar @ 1.75 GHz** — the NT-derived host OS on custom console hardware. ([source](https://fr.wikipedia.org/wiki/Jaguar_(microarchitecture)), [source](https://en.wikipedia.org/wiki/Xbox_One), [Digital Foundry: Xbox One CPU speed increased to 1.75 GHz](https://www.digitalfoundry.net/articles/digitalfoundry-xbox-one-cpu-speed-increased-in-production-hardware), [Eurogamer: eight-core AMD processor @ 1.75 GHz](https://www.eurogamer.net/digitalfoundry-xbox-one-cpu-speed-increased-in-production-hardware))
-- **Photo:** [Xbox One console](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg), retained beside the reviewer-requested technical bullets.
+- **Photo:** [Xbox One console](https://commons.wikimedia.org/wiki/File:Xbox-One-Console-FL.jpg), retained beside the reviewer-requested technical bullets. Photo by **Evan-Amos**, released into the **public domain**; file dated 21 September 2015 and saved at 1280×879 as `images/xbox-one-console.jpg`. The caption refers to the console’s 2013 release.
 - **Notes:**
   - **Cutler’s age when he joined:** Microsoft confirmed his move to Xbox in **January 2012**, when he was **69** and months before his **70th birthday on March 13, 2012**. ([source](https://en.wikipedia.org/wiki/Dave_Cutler), [Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
   - **Late-career through-line:** **NT kernel → Azure cloud hypervisor → Xbox One hypervisor**. ([Microsoft’s Cutler history](https://news.microsoft.com/features/the-engineers-engineer-computer-industry-luminaries-salute-dave-cutlers-five-decade-long-quest-for-quality/))
@@ -283,7 +283,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ## Slide 20 — Closing
 
-- **On slide:** White background; waving Windows flag SVG centered in the upper half (bookend with slide 1); below it **“Thank you”** in large bold type and **“Questions?”** in smaller gray type. No other text.
+- **On slide:** White background; waving Windows flag SVG (`images/flag-windows.svg`) centered in the upper half (bookend with slide 1); below it **“Thank you”** in large bold type and **“Questions?”** in smaller gray type. No other text.
 - **Goal:** Land the through-line.
 - **Content:** "From a BASIC interpreter on paper tape for a **2 MHz** 8080 in 1975 to the NT kernel in your **multi-GHz** PC, in Azure's data centers, and inside your Xbox — that's the origin story of Windows." Thank you / questions.
 - **Photo:** Reuse the title slide's classic waving Windows flag to bookend the story.
@@ -293,7 +293,7 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 ## Open questions for review
 
 1. Slide count: 20 slides is ~30–40 min of talking. Trim candidates: the GUI detour (slides 7–9) could compress to two slides.
-2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the Windows 95 screenshot (GUIdebook; © Marcin Wichary unless stated otherwise; no explicit reuse license found), the NT 3.1 screenshot (betawiki), and other Windows screenshots need a per-image license check before publishing. The selected Windows 3.0 screenshot requires unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
+2. Photo licensing: the Popular Electronics cover, the Paterson portrait (msdos.club), the CHM Alto photo (© PARC; reviewer-selected), the Windows 1.0 screenshot (vi.wikipedia), the Windows 95 screenshot (GUIdebook; © Marcin Wichary unless stated otherwise; no explicit reuse license found), and other Windows screenshots need a per-image license check before publishing. The selected Windows 3.0 and Windows NT 3.1 screenshots require unaltered use (resizing only) and the attribution **"Used with permission from Microsoft."**
 3. Cutler photo (slide 14): public-domain White House portrait chosen; confirm it suits the "leaves DEC" beat or pick the Azure-era photo instead.
 4. Do we want a timeline slide at the start (1975 → today) as an orientation aid?
 5. Caption design: captions sit centered directly below the image and only appear when they describe the photo itself — slides 3 and 5 have no caption. Add more or strip all if you prefer.
@@ -320,3 +320,5 @@ Unresolved / wiki-only sourcing: slide 6 (Compaq sales figures) rests on Wikiped
 **Built slides 1–9:** the fact-check corrections themselves did not change visible on-slide content; slide 8's later Alto replacement is an explicit editorial change.
 
 **Built slides 10–13:** chapter 4 is implemented in `index.html` with local images. The OS/2 slide uses the reviewer-specified OS2World File System desktop; Microsoft attribution and the OS2World CC BY-SA credit are recorded in `README.md`.
+
+**Built slides 14–20:** all remaining slides are implemented in `index.html` with responsive text, inline SVG timelines and a stacked Xbox layout. BetaWiki returned 403 for the selected NT 3.1 RTM image, so slide 16 uses the accessible Wikipedia NT 3.1 desktop with Microsoft permission; image credits and attribution are recorded in `README.md`.
