@@ -2,6 +2,15 @@
 
 Draft for review. Working conventions (sources, prices, MHz thread, photo licensing, clean slides) live in [AGENTS.md](AGENTS.md).
 
+## Chapters
+
+- [Chapter 1 — The Altair & MS Basic (1975)](#chapter-1)
+- [Chapter 2 — The IBM PC & MS-DOS (1981)](#chapter-2)
+- [Chapter 3 — Detour: the birth of the GUI (1968–1984)](#chapter-3)
+- [Chapter 4 — Windows, OS/2 & the divorce (1985–1995)](#chapter-4)
+- [Chapter 5 — The NT Skunkworks: meanwhile (1988–1993)](#chapter-5)
+- [Chapter 6 — Modern Windows (2001–today)](#chapter-6)
+
 ---
 
 ## Slide 1 — Title
@@ -12,6 +21,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **Photo:** Classic waving Windows flag (1992–2001 era): [Windows Logo (1992-2001).svg](https://commons.wikimedia.org/wiki/File:Windows_Logo_(1992-2001).svg)
 
 ---
+
+<a id="chapter-1"></a>
 
 ## Chapter 1 — The Altair & MS Basic (1975)
 
@@ -45,6 +56,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **Notes:** Best anecdotes if time allows: Allen wrote the missing **bootloader in 8080 machine code on the plane** before landing ([source](https://en.wikipedia.org/wiki/Altair_BASIC)); Gates' **1976 Open Letter to Hobbyists** declared that software must be paid for ([source](https://en.wikipedia.org/wiki/Open_Letter_to_Hobbyists)).
 
 ---
+
+<a id="chapter-2"></a>
 
 ## Chapter 2 — The IBM PC & MS-DOS (1981)
 
@@ -81,6 +94,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ---
 
+<a id="chapter-3"></a>
+
 ## Chapter 3 — Detour: the birth of the GUI (1968–1984)
 
 ### Slide 7 — The Mother of All Demos (1968): where the GUI was conceived
@@ -114,6 +129,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **Photo:** **[Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd](https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited_2.jpg)** — Library of Congress, **no known copyright restrictions**; the Mac is running, GUI on screen. Alternate: [Macintosh 128k hardware](https://commons.wikimedia.org/wiki/File:Macintosh_128k.jpg) (CC-BY-SA).
 
 ---
+
+<a id="chapter-4"></a>
 
 ## Chapter 4 — Windows, OS/2 & the divorce (1985–1995)
 
@@ -176,6 +193,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 
 ---
 
+<a id="chapter-5"></a>
+
 ## Chapter 5 — The NT Skunkworks: meanwhile (1988–1993)
 
 ### Slide 15 — Dave Cutler leaves DEC
@@ -219,6 +238,8 @@ Draft for review. Working conventions (sources, prices, MHz thread, photo licens
 - **Photo:** [Windows NT 3.1 RTM desktop screenshot](https://betawiki.net/wiki/Special:FilePath/WindowsNT31-RTM-Desktop.png) (chosen by reviewer) — file page + license: [betawiki.net](https://betawiki.net/wiki/File:WindowsNT31-RTM-Desktop.png#mw-jump-to-license). ⚠️ check license.
 
 ---
+
+<a id="chapter-6"></a>
 
 ## Chapter 6 — Modern Windows (2001–today)
 
